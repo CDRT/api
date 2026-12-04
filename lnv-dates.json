@@ -1,8 +1,9 @@
 [
  {
-   "Model": "ThinkPad 11e ",
+   "Model": "ThinkPad 11e",
    "Machine Types": "20ED, 20EE",
    "Announce Date": "4/1/2015",
+   "Platform": "",
    "Last Order Date": "6/30/2020",
    "End of Production Date": "7/30/2020",
    "End of Support Date": "7/30/2025"
@@ -11,6 +12,7 @@
    "Model": "ThinkPad 11e Gen 2",
    "Machine Types": "20E6, 20E8",
    "Announce Date": "4/1/2015",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -19,6 +21,7 @@
    "Model": "ThinkPad 11e Gen 3",
    "Machine Types": "20G9, 20GB",
    "Announce Date": "2/1/2016",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -27,6 +30,7 @@
    "Model": "ThinkPad 11e Gen 4",
    "Machine Types": "20HT, 20HV",
    "Announce Date": "3/1/2017",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -35,14 +39,16 @@
    "Model": "ThinkPad 11e Gen 5",
    "Machine Types": "20LQ, 20LR",
    "Announce Date": "10/24/2022",
+   "Platform": "",
    "Last Order Date": "6/30/2022",
    "End of Production Date": "7/30/2022",
    "End of Support Date": "7/30/2027"
  },
  {
-   "Model": "ThinkPad 11e Yoga ",
+   "Model": "ThinkPad 11e Yoga",
    "Machine Types": "20D9, 20DA",
    "Announce Date": "6/1/2014",
+   "Platform": "",
    "Last Order Date": "6/30/2020",
    "End of Production Date": "7/30/2020",
    "End of Support Date": "7/30/2025"
@@ -51,6 +57,7 @@
    "Model": "ThinkPad 11e Yoga Gen 5",
    "Machine Types": "20LM, 20LN",
    "Announce Date": "10/24/2022",
+   "Platform": "",
    "Last Order Date": "3/31/2023",
    "End of Production Date": "4/30/2023",
    "End of Support Date": "4/30/2028"
@@ -59,6 +66,7 @@
    "Model": "ThinkPad 11e Yoga Gen 6",
    "Machine Types": "20SE, 20SF",
    "Announce Date": "3/25/2020",
+   "Platform": "",
    "Last Order Date": "6/30/2022",
    "End of Production Date": "7/30/2022",
    "End of Support Date": "7/30/2027"
@@ -67,6 +75,7 @@
    "Model": "ThinkPad 13",
    "Machine Types": "20GJ, 20GK",
    "Announce Date": "3/1/2016",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -75,6 +84,7 @@
    "Model": "ThinkPad 13 Gen 2",
    "Machine Types": "20J1, 20J2",
    "Announce Date": "12/1/2016",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -83,6 +93,7 @@
    "Model": "ThinkPad A275",
    "Machine Types": "20KC, 20KD",
    "Announce Date": "9/1/2017",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -91,6 +102,7 @@
    "Model": "ThinkPad A285",
    "Machine Types": "20MW, 20MX",
    "Announce Date": "8/28/2018",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -99,6 +111,7 @@
    "Model": "ThinkPad A475",
    "Machine Types": "20KL, 20KM",
    "Announce Date": "9/1/2017",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -107,6 +120,7 @@
    "Model": "ThinkPad A485",
    "Machine Types": "20MU, 20MV",
    "Announce Date": "7/18/2018",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -115,6 +129,7 @@
    "Model": "ThinkPad E14",
    "Machine Types": "20RA, 20RB",
    "Announce Date": "10/1/2019",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -123,6 +138,7 @@
    "Model": "ThinkPad E14 Gen 2",
    "Machine Types": "20TA, 20TB",
    "Announce Date": "11/10/2020",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -131,6 +147,7 @@
    "Model": "ThinkPad E14 Gen 2 AMD",
    "Machine Types": "20T6, 20T7",
    "Announce Date": "5/25/2021",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -139,6 +156,7 @@
    "Model": "ThinkPad E14 Gen 3 AMD",
    "Machine Types": "20Y7, 20YD, 20YE, 20YF",
    "Announce Date": "5/18/2021",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -147,6 +165,7 @@
    "Model": "ThinkPad E14 Gen 4",
    "Machine Types": "21E3, 21E4",
    "Announce Date": "5/17/2022",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -155,6 +174,7 @@
    "Model": "ThinkPad E14 Gen 4 AMD",
    "Machine Types": "21EB, 21EC",
    "Announce Date": "3/22/2022",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -163,6 +183,7 @@
    "Model": "ThinkPad E14 Gen 5",
    "Machine Types": "21JK, 21JL",
    "Announce Date": "9/26/2023",
+   "Platform": "",
    "Last Order Date": "5/31/2025",
    "End of Production Date": "6/30/2025",
    "End of Support Date": "6/30/2030"
@@ -171,6 +192,7 @@
    "Model": "ThinkPad E14 Gen 5 AMD",
    "Machine Types": "21JR, 21JS",
    "Announce Date": "8/22/2023",
+   "Platform": "",
    "Last Order Date": "5/31/2025",
    "End of Production Date": "6/30/2025",
    "End of Support Date": "6/30/2030"
@@ -179,6 +201,7 @@
    "Model": "ThinkPad E14 Gen 6",
    "Machine Types": "21M7, 21M8",
    "Announce Date": "3/19/2024",
+   "Platform": "",
    "Last Order Date": "9/30/2026",
    "End of Production Date": "10/30/2026",
    "End of Support Date": "10/30/2031"
@@ -187,6 +210,7 @@
    "Model": "ThinkPad E14 Gen 6 AMD",
    "Machine Types": "21M3, 21M4",
    "Announce Date": "4/9/2024",
+   "Platform": "",
    "Last Order Date": "3/31/2026",
    "End of Production Date": "4/30/2026",
    "End of Support Date": "4/30/2031"
@@ -195,6 +219,7 @@
    "Model": "ThinkPad E14 Gen 7",
    "Machine Types": "21SX, 21SY, 21T9, 21TA",
    "Announce Date": "6/10/2025",
+   "Platform": "",
    "Last Order Date": "12/31/2027",
    "End of Production Date": "1/31/2028",
    "End of Support Date": "1/31/2033"
@@ -203,6 +228,7 @@
    "Model": "ThinkPad E14 Gen 7 AMD",
    "Machine Types": "21T0, 21T1",
    "Announce Date": "6/26/2025",
+   "Platform": "",
    "Last Order Date": "11/30/2026",
    "End of Production Date": "12/30/2026",
    "End of Support Date": "12/30/2031"
@@ -211,14 +237,25 @@
    "Model": "ThinkPad E14 Gen 8",
    "Machine Types": "21Y6, 21Y7",
    "Announce Date": "5/13/2026",
+   "Platform": "Intel-WCL-U",
    "Last Order Date": "7/31/2028",
    "End of Production Date": "8/31/2028",
    "End of Support Date": "8/31/2033"
  },
  {
+   "Model": "ThinkPad E14 Gen 8",
+   "Machine Types": "21Y8, 21Y9",
+   "Announce Date": "7/22/2026",
+   "Platform": "Intel-PTL-H",
+   "Last Order Date": "9/30/2027",
+   "End of Production Date": "10/30/2027",
+   "End of Support Date": "10/30/2032"
+ },
+ {
    "Model": "ThinkPad E14 Gen 8 AMD",
    "Machine Types": "21Y2, 21Y3",
    "Announce Date": "6/12/2026",
+   "Platform": "AMD-Gorgon-FP8",
    "Last Order Date": "3/30/2028",
    "End of Production Date": "4/30/2028",
    "End of Support Date": "4/30/2033"
@@ -227,6 +264,7 @@
    "Model": "ThinkPad E15",
    "Machine Types": "20RD, 20RE",
    "Announce Date": "11/5/2019",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -235,6 +273,7 @@
    "Model": "ThinkPad E15 Gen 2",
    "Machine Types": "20TD, 20TE",
    "Announce Date": "11/10/2020",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -243,6 +282,7 @@
    "Model": "ThinkPad E15 Gen 2 AMD",
    "Machine Types": "20T8, 20T9",
    "Announce Date": "7/7/2020",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -251,6 +291,7 @@
    "Model": "ThinkPad E15 Gen 3 AMD",
    "Machine Types": "20YG, 20YH, 20YJ, 20YK",
    "Announce Date": "5/18/2021",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -259,6 +300,7 @@
    "Model": "ThinkPad E15 Gen 4",
    "Machine Types": "21E6, 21E7",
    "Announce Date": "5/17/2022",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -267,6 +309,7 @@
    "Model": "ThinkPad E15 Gen 4 AMD",
    "Machine Types": "21ED, 21EE",
    "Announce Date": "3/22/2022",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -275,6 +318,7 @@
    "Model": "ThinkPad E16 Gen 1",
    "Machine Types": "21JN, 21JQ",
    "Announce Date": "9/26/2023",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -283,6 +327,7 @@
    "Model": "ThinkPad E16 Gen 1 AMD",
    "Machine Types": "21JT, 21JU",
    "Announce Date": "8/22/2023",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -291,6 +336,7 @@
    "Model": "ThinkPad E16 Gen 2",
    "Machine Types": "21MA, 21MB",
    "Announce Date": "3/19/2024",
+   "Platform": "",
    "Last Order Date": "9/30/2025",
    "End of Production Date": "10/30/2025",
    "End of Support Date": "10/30/2030"
@@ -299,6 +345,7 @@
    "Model": "ThinkPad E16 Gen 2 AMD",
    "Machine Types": "21M5, 21M6",
    "Announce Date": "4/9/2024",
+   "Platform": "",
    "Last Order Date": "3/31/2026",
    "End of Production Date": "4/30/2026",
    "End of Support Date": "4/30/2031"
@@ -307,6 +354,7 @@
    "Model": "ThinkPad E16 Gen 3",
    "Machine Types": "21SR, 21SS, 21TF, 21TG",
    "Announce Date": "6/10/2025",
+   "Platform": "",
    "Last Order Date": "3/31/2027",
    "End of Production Date": "4/30/2027",
    "End of Support Date": "4/30/2032"
@@ -315,14 +363,25 @@
    "Model": "ThinkPad E16 Gen 3 AMD",
    "Machine Types": "21ST, 21SU",
    "Announce Date": "1/1/2025",
+   "Platform": "",
    "Last Order Date": "12/31/2027",
    "End of Production Date": "1/31/2028",
    "End of Support Date": "1/31/2033"
  },
  {
-   "Model": "ThinkPad E16 Gen 4 ",
+   "Model": "ThinkPad E16 Gen 4",
    "Machine Types": "21YC, 21YD",
    "Announce Date": "5/13/2026",
+   "Platform": "Intel-PTL-H",
+   "Last Order Date": "9/30/2027",
+   "End of Production Date": "10/30/2027",
+   "End of Support Date": "10/30/2032"
+ },
+ {
+   "Model": "ThinkPad E16 Gen 4",
+   "Machine Types": "21YC, 21YD",
+   "Announce Date": "5/13/2026",
+   "Platform": "Intel-WCL-U",
    "Last Order Date": "7/31/2028",
    "End of Production Date": "8/31/2028",
    "End of Support Date": "8/31/2033"
@@ -331,6 +390,7 @@
    "Model": "ThinkPad E16 Gen 4 AMD",
    "Machine Types": "21Y4, 21Y5",
    "Announce Date": "6/12/2026",
+   "Platform": "AMD-Gorgon-FP8",
    "Last Order Date": "3/30/2028",
    "End of Production Date": "4/30/2028",
    "End of Support Date": "4/30/2033"
@@ -339,6 +399,7 @@
    "Model": "ThinkPad E450",
    "Machine Types": "20DC",
    "Announce Date": "1/1/2015",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -347,6 +408,7 @@
    "Model": "ThinkPad E455",
    "Machine Types": "20DE",
    "Announce Date": "1/1/2015",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -355,6 +417,7 @@
    "Model": "ThinkPad E460",
    "Machine Types": "20ET",
    "Announce Date": "11/1/2015",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -363,6 +426,7 @@
    "Model": "ThinkPad E465",
    "Machine Types": "20EX",
    "Announce Date": "11/1/2015",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -371,6 +435,7 @@
    "Model": "ThinkPad E470",
    "Machine Types": "20H1",
    "Announce Date": "9/1/2016",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -379,6 +444,7 @@
    "Model": "ThinkPad E475",
    "Machine Types": "20H4",
    "Announce Date": "11/1/2016",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -387,6 +453,7 @@
    "Model": "ThinkPad E480",
    "Machine Types": "20KN, 20KQ",
    "Announce Date": "12/26/2017",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -395,6 +462,7 @@
    "Model": "ThinkPad E485",
    "Machine Types": "20KU",
    "Announce Date": "7/1/2018",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -403,6 +471,7 @@
    "Model": "ThinkPad E490",
    "Machine Types": "20N8, 20N9",
    "Announce Date": "12/25/2018",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -411,6 +480,7 @@
    "Model": "ThinkPad E490s",
    "Machine Types": "20NG",
    "Announce Date": "3/19/2019",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -419,6 +489,7 @@
    "Model": "ThinkPad E495",
    "Machine Types": "20NE",
    "Announce Date": "4/30/2019",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -427,6 +498,7 @@
    "Model": "ThinkPad E550",
    "Machine Types": "20DF",
    "Announce Date": "1/1/2015",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -435,6 +507,7 @@
    "Model": "ThinkPad E560",
    "Machine Types": "20EV",
    "Announce Date": "11/1/2015",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -443,6 +516,7 @@
    "Model": "ThinkPad E565",
    "Machine Types": "20EY",
    "Announce Date": "11/1/2015",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -451,6 +525,7 @@
    "Model": "ThinkPad E570",
    "Machine Types": "20H5",
    "Announce Date": "9/1/2016",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -459,6 +534,7 @@
    "Model": "ThinkPad E575",
    "Machine Types": "20H8",
    "Announce Date": "11/1/2016",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -467,6 +543,7 @@
    "Model": "ThinkPad E580",
    "Machine Types": "20KS",
    "Announce Date": "1/9/2018",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -475,6 +552,7 @@
    "Model": "ThinkPad E585",
    "Machine Types": "20KV",
    "Announce Date": "6/1/2018",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -483,6 +561,7 @@
    "Model": "ThinkPad E590",
    "Machine Types": "20NB, 20NC",
    "Announce Date": "12/25/2018",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -491,6 +570,7 @@
    "Model": "ThinkPad E595",
    "Machine Types": "20NF",
    "Announce Date": "4/30/2019",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -499,6 +579,7 @@
    "Model": "ThinkPad L13 2-in-1 Gen 5",
    "Machine Types": "21LM, 21LN",
    "Announce Date": "4/19/2024",
+   "Platform": "",
    "Last Order Date": "12/31/2025",
    "End of Production Date": "1/31/2026",
    "End of Support Date": "1/31/2031"
@@ -507,6 +588,7 @@
    "Model": "ThinkPad L13 2-in-1 Gen 6 AMD",
    "Machine Types": "21RD, 21RE",
    "Announce Date": "7/18/2025",
+   "Platform": "",
    "Last Order Date": "12/31/2028",
    "End of Production Date": "1/31/2029",
    "End of Support Date": "1/31/2034"
@@ -515,6 +597,7 @@
    "Model": "ThinkPad L13 Gen 1",
    "Machine Types": "20R3, 20R4",
    "Announce Date": "10/29/2019",
+   "Platform": "",
    "Last Order Date": "12/31/2022",
    "End of Production Date": "1/31/2023",
    "End of Support Date": "1/31/2028"
@@ -523,6 +606,7 @@
    "Model": "ThinkPad L13 Gen 2",
    "Machine Types": "20VH, 20VJ",
    "Announce Date": "11/3/2020",
+   "Platform": "",
    "Last Order Date": "12/31/2022",
    "End of Production Date": "1/31/2023",
    "End of Support Date": "1/31/2028"
@@ -531,6 +615,7 @@
    "Model": "ThinkPad L13 Gen 2 AMD",
    "Machine Types": "21AB, 21AC",
    "Announce Date": "7/21/2021",
+   "Platform": "",
    "Last Order Date": "12/31/2022",
    "End of Production Date": "1/31/2023",
    "End of Support Date": "1/31/2028"
@@ -539,6 +624,7 @@
    "Model": "ThinkPad L13 Gen 3",
    "Machine Types": "21B3, 21B4",
    "Announce Date": "4/20/2022",
+   "Platform": "",
    "Last Order Date": "12/31/2023",
    "End of Production Date": "1/31/2024",
    "End of Support Date": "1/31/2029"
@@ -547,6 +633,7 @@
    "Model": "ThinkPad L13 Gen 3 AMD",
    "Machine Types": "21B9, 21BA",
    "Announce Date": "4/14/2022",
+   "Platform": "",
    "Last Order Date": "12/31/2023",
    "End of Production Date": "1/31/2024",
    "End of Support Date": "1/31/2029"
@@ -555,6 +642,7 @@
    "Model": "ThinkPad L13 Gen 4",
    "Machine Types": "21FG, 21FH",
    "Announce Date": "12/26/2023",
+   "Platform": "",
    "Last Order Date": "6/30/2025",
    "End of Production Date": "7/30/2025",
    "End of Support Date": "7/30/2030"
@@ -563,6 +651,7 @@
    "Model": "ThinkPad L13 Gen 4 AMD",
    "Machine Types": "21FN, 21FQ",
    "Announce Date": "12/26/2023",
+   "Platform": "",
    "Last Order Date": "12/31/2025",
    "End of Production Date": "1/31/2026",
    "End of Support Date": "1/31/2031"
@@ -571,6 +660,7 @@
    "Model": "ThinkPad L13 Gen 5",
    "Machine Types": "21LB, 21LC",
    "Announce Date": "4/19/2024",
+   "Platform": "",
    "Last Order Date": "12/31/2025",
    "End of Production Date": "1/31/2026",
    "End of Support Date": "1/31/2031"
@@ -579,6 +669,7 @@
    "Model": "ThinkPad L13 Gen 6 AMD",
    "Machine Types": "21RB, 21RC",
    "Announce Date": "7/18/2025",
+   "Platform": "",
    "Last Order Date": "12/31/2027",
    "End of Production Date": "1/31/2028",
    "End of Support Date": "1/31/2033"
@@ -587,6 +678,7 @@
    "Model": "ThinkPad L13 Yoga Gen 1",
    "Machine Types": "20R5, 20R6",
    "Announce Date": "10/29/2019",
+   "Platform": "",
    "Last Order Date": "12/31/2022",
    "End of Production Date": "1/31/2023",
    "End of Support Date": "1/31/2028"
@@ -595,6 +687,7 @@
    "Model": "ThinkPad L13 Yoga Gen 2",
    "Machine Types": "20VK, 20VL",
    "Announce Date": "12/15/2020",
+   "Platform": "",
    "Last Order Date": "12/31/2022",
    "End of Production Date": "1/31/2023",
    "End of Support Date": "1/31/2028"
@@ -603,14 +696,16 @@
    "Model": "ThinkPad L13 Yoga Gen 2 AMD",
    "Machine Types": "21AD, 21AE",
    "Announce Date": "7/21/2021",
+   "Platform": "",
    "Last Order Date": "12/31/2022",
    "End of Production Date": "1/31/2023",
    "End of Support Date": "1/31/2028"
  },
  {
-   "Model": "ThinkPad L13 Yoga Gen 3 ",
+   "Model": "ThinkPad L13 Yoga Gen 3",
    "Machine Types": "21B5, 21B6",
    "Announce Date": "4/20/2022",
+   "Platform": "",
    "Last Order Date": "12/31/2023",
    "End of Production Date": "1/31/2024",
    "End of Support Date": "1/31/2029"
@@ -619,6 +714,7 @@
    "Model": "ThinkPad L13 Yoga Gen 3 AMD",
    "Machine Types": "21BB, 21BC",
    "Announce Date": "7/19/2022",
+   "Platform": "",
    "Last Order Date": "12/31/2023",
    "End of Production Date": "1/31/2024",
    "End of Support Date": "1/31/2029"
@@ -627,6 +723,7 @@
    "Model": "ThinkPad L13 Yoga Gen 4",
    "Machine Types": "21FJ, 21FK",
    "Announce Date": "9/30/2023",
+   "Platform": "",
    "Last Order Date": "6/30/2025",
    "End of Production Date": "7/30/2025",
    "End of Support Date": "7/30/2030"
@@ -635,14 +732,16 @@
    "Model": "ThinkPad L13 Yoga Gen 4 AMD",
    "Machine Types": "21FR, 21FS",
    "Announce Date": "12/26/2023",
+   "Platform": "",
    "Last Order Date": "12/31/2025",
    "End of Production Date": "1/31/2026",
    "End of Support Date": "1/31/2031"
  },
  {
-   "Model": "ThinkPad L14 Gen 1 ",
+   "Model": "ThinkPad L14 Gen 1",
    "Machine Types": "20U1, 20U2",
    "Announce Date": "5/19/2020",
+   "Platform": "",
    "Last Order Date": "12/31/2022",
    "End of Production Date": "1/31/2023",
    "End of Support Date": "1/31/2028"
@@ -651,6 +750,7 @@
    "Model": "ThinkPad L14 Gen 1 AMD",
    "Machine Types": "20U5, 20U6",
    "Announce Date": "7/21/2020",
+   "Platform": "",
    "Last Order Date": "6/30/2022",
    "End of Production Date": "7/30/2022",
    "End of Support Date": "7/30/2027"
@@ -659,6 +759,7 @@
    "Model": "ThinkPad L14 Gen 2",
    "Machine Types": "20X1, 20X2",
    "Announce Date": "12/29/2020",
+   "Platform": "",
    "Last Order Date": "9/30/2023",
    "End of Production Date": "10/30/2023",
    "End of Support Date": "10/30/2028"
@@ -667,6 +768,7 @@
    "Model": "ThinkPad L14 Gen 2 AMD",
    "Machine Types": "20X5, 20X6",
    "Announce Date": "5/4/2021",
+   "Platform": "",
    "Last Order Date": "12/31/2022",
    "End of Production Date": "1/31/2023",
    "End of Support Date": "1/31/2028"
@@ -675,6 +777,7 @@
    "Model": "ThinkPad L14 Gen 3",
    "Machine Types": "21C1, 21C2",
    "Announce Date": "5/12/2022",
+   "Platform": "",
    "Last Order Date": "12/31/2023",
    "End of Production Date": "1/31/2024",
    "End of Support Date": "1/31/2029"
@@ -683,6 +786,7 @@
    "Model": "ThinkPad L14 Gen 3 AMD",
    "Machine Types": "21C5, 21C6",
    "Announce Date": "4/19/2022",
+   "Platform": "",
    "Last Order Date": "12/31/2023",
    "End of Production Date": "1/31/2024",
    "End of Support Date": "1/31/2029"
@@ -691,6 +795,7 @@
    "Model": "ThinkPad L14 Gen 4",
    "Machine Types": "21H1, 21H2",
    "Announce Date": "5/9/2023",
+   "Platform": "",
    "Last Order Date": "9/30/2025",
    "End of Production Date": "10/30/2025",
    "End of Support Date": "10/30/2030"
@@ -699,14 +804,16 @@
    "Model": "ThinkPad L14 Gen 4 AMD",
    "Machine Types": "21H5, 21H6",
    "Announce Date": "3/29/2023",
+   "Platform": "",
    "Last Order Date": "12/31/2024",
    "End of Production Date": "1/31/2025",
    "End of Support Date": "1/31/2030"
  },
  {
-   "Model": "ThinkPad L14 Gen 5 ",
+   "Model": "ThinkPad L14 Gen 5",
    "Machine Types": "21L1, 21L2",
    "Announce Date": "4/16/2024",
+   "Platform": "",
    "Last Order Date": "12/31/2025",
    "End of Production Date": "1/31/2026",
    "End of Support Date": "1/31/2031"
@@ -715,14 +822,16 @@
    "Model": "ThinkPad L14 Gen 5 AMD",
    "Machine Types": "21L5, 21L6",
    "Announce Date": "3/19/2024",
+   "Platform": "",
    "Last Order Date": "12/31/2025",
    "End of Production Date": "1/31/2026",
    "End of Support Date": "1/31/2031"
  },
  {
    "Model": "ThinkPad L14 Gen 6",
-   "Machine Types": "216, 21S7",
+   "Machine Types": "21S6, 21S7",
    "Announce Date": "6/6/2025",
+   "Platform": "Intel-ARL",
    "Last Order Date": "3/31/2027",
    "End of Production Date": "4/30/2027",
    "End of Support Date": "4/30/2032"
@@ -731,6 +840,7 @@
    "Model": "ThinkPad L14 Gen 6 AMD",
    "Machine Types": "21S8, 21S9",
    "Announce Date": "7/10/2025",
+   "Platform": "AMD-Krackan",
    "Last Order Date": "12/31/2028",
    "End of Production Date": "1/31/2029",
    "End of Support Date": "1/31/2034"
@@ -739,6 +849,7 @@
    "Model": "ThinkPad L15 Gen 1",
    "Machine Types": "20U3, 20U4",
    "Announce Date": "5/19/2020",
+   "Platform": "",
    "Last Order Date": "12/31/2021",
    "End of Production Date": "1/31/2022",
    "End of Support Date": "1/31/2027"
@@ -747,6 +858,7 @@
    "Model": "ThinkPad L15 Gen 1 AMD",
    "Machine Types": "20U7, 20U8",
    "Announce Date": "7/21/2020",
+   "Platform": "",
    "Last Order Date": "12/31/2021",
    "End of Production Date": "1/31/2022",
    "End of Support Date": "1/31/2027"
@@ -755,6 +867,7 @@
    "Model": "ThinkPad L15 Gen 2",
    "Machine Types": "20X3, 20X4",
    "Announce Date": "12/29/2020",
+   "Platform": "",
    "Last Order Date": "9/30/2023",
    "End of Production Date": "10/30/2023",
    "End of Support Date": "10/30/2028"
@@ -763,6 +876,7 @@
    "Model": "ThinkPad L15 Gen 2 AMD",
    "Machine Types": "20X7, 20X8",
    "Announce Date": "5/4/2021",
+   "Platform": "",
    "Last Order Date": "12/31/2022",
    "End of Production Date": "1/31/2023",
    "End of Support Date": "1/31/2028"
@@ -771,6 +885,7 @@
    "Model": "ThinkPad L15 Gen 3",
    "Machine Types": "21C3, 21C4",
    "Announce Date": "5/12/2022",
+   "Platform": "",
    "Last Order Date": "12/31/2023",
    "End of Production Date": "1/31/2024",
    "End of Support Date": "1/31/2029"
@@ -779,6 +894,7 @@
    "Model": "ThinkPad L15 Gen 3 AMD",
    "Machine Types": "21C7, 21C8",
    "Announce Date": "3/7/2022",
+   "Platform": "",
    "Last Order Date": "12/31/2023",
    "End of Production Date": "1/31/2024",
    "End of Support Date": "1/31/2029"
@@ -787,6 +903,7 @@
    "Model": "ThinkPad L15 Gen 4",
    "Machine Types": "21H3, 21H4",
    "Announce Date": "5/9/2023",
+   "Platform": "",
    "Last Order Date": "9/30/2025",
    "End of Production Date": "10/30/2025",
    "End of Support Date": "10/30/2030"
@@ -795,6 +912,7 @@
    "Model": "ThinkPad L15 Gen 4 AMD",
    "Machine Types": "21H7, 21H8",
    "Announce Date": "3/29/2023",
+   "Platform": "",
    "Last Order Date": "12/31/2024",
    "End of Production Date": "1/31/2025",
    "End of Support Date": "1/31/2030"
@@ -803,6 +921,7 @@
    "Model": "ThinkPad L16 Gen 1",
    "Machine Types": "21L3, 21L4",
    "Announce Date": "4/16/2024",
+   "Platform": "",
    "Last Order Date": "12/31/2025",
    "End of Production Date": "1/31/2026",
    "End of Support Date": "1/31/2031"
@@ -811,6 +930,7 @@
    "Model": "ThinkPad L16 Gen 1 AMD",
    "Machine Types": "21L7, 21L8",
    "Announce Date": "3/19/2024",
+   "Platform": "",
    "Last Order Date": "12/31/2025",
    "End of Production Date": "1/31/2026",
    "End of Support Date": "1/31/2031"
@@ -819,6 +939,7 @@
    "Model": "ThinkPad L16 Gen 2",
    "Machine Types": "21SA, 21SB",
    "Announce Date": "6/6/2025",
+   "Platform": "",
    "Last Order Date": "3/31/2027",
    "End of Production Date": "4/30/2027",
    "End of Support Date": "4/30/2032"
@@ -827,6 +948,7 @@
    "Model": "ThinkPad L16 Gen 2 AMD",
    "Machine Types": "21SC, 21SD",
    "Announce Date": "7/10/2025",
+   "Platform": "",
    "Last Order Date": "12/31/2028",
    "End of Production Date": "1/31/2029",
    "End of Support Date": "1/31/2034"
@@ -835,6 +957,7 @@
    "Model": "ThinkPad L380",
    "Machine Types": "20M5, 20M6",
    "Announce Date": "2/13/2018",
+   "Platform": "",
    "Last Order Date": "6/30/2020",
    "End of Production Date": "7/30/2020",
    "End of Support Date": "7/30/2025"
@@ -843,6 +966,7 @@
    "Model": "ThinkPad L380 Yoga",
    "Machine Types": "20M7, 20M8",
    "Announce Date": "2/13/2018",
+   "Platform": "",
    "Last Order Date": "6/30/2020",
    "End of Production Date": "7/30/2020",
    "End of Support Date": "7/30/2025"
@@ -851,6 +975,7 @@
    "Model": "ThinkPad L390",
    "Machine Types": "20NR, 20NS",
    "Announce Date": "12/25/2018",
+   "Platform": "",
    "Last Order Date": "12/31/2020",
    "End of Production Date": "1/31/2021",
    "End of Support Date": "1/31/2026"
@@ -859,6 +984,7 @@
    "Model": "ThinkPad L390 Yoga",
    "Machine Types": "20NT, 20NU",
    "Announce Date": "12/25/2018",
+   "Platform": "",
    "Last Order Date": "12/31/2020",
    "End of Production Date": "1/31/2021",
    "End of Support Date": "1/31/2026"
@@ -867,6 +993,7 @@
    "Model": "ThinkPad L460",
    "Machine Types": "20FU, 20FV",
    "Announce Date": "1/1/2016",
+   "Platform": "",
    "Last Order Date": "",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -875,6 +1002,7 @@
    "Model": "ThinkPad L470",
    "Machine Types": "20J4, 20J5, 20JU, 20JV",
    "Announce Date": "1/31/2017",
+   "Platform": "",
    "Last Order Date": "2/29/2020",
    "End of Production Date": "3/29/2020",
    "End of Support Date": "3/29/2025"
@@ -883,6 +1011,7 @@
    "Model": "ThinkPad L480",
    "Machine Types": "20LS, 20LT",
    "Announce Date": "2/6/2018",
+   "Platform": "",
    "Last Order Date": "6/30/2020",
    "End of Production Date": "7/30/2020",
    "End of Support Date": "7/30/2025"
@@ -891,6 +1020,7 @@
    "Model": "ThinkPad L490",
    "Machine Types": "20Q5, 20Q6",
    "Announce Date": "6/4/2019",
+   "Platform": "",
    "Last Order Date": "12/31/2020",
    "End of Production Date": "1/31/2021",
    "End of Support Date": "1/31/2026"
@@ -899,6 +1029,7 @@
    "Model": "ThinkPad L560",
    "Machine Types": "20F1, 20F2",
    "Announce Date": "2/1/2016",
+   "Platform": "",
    "Last Order Date": "",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -907,6 +1038,7 @@
    "Model": "ThinkPad L570",
    "Machine Types": "20J8, 20J9, 20JQ, 20JR",
    "Announce Date": "3/31/2017",
+   "Platform": "",
    "Last Order Date": "2/29/2020",
    "End of Production Date": "3/29/2020",
    "End of Support Date": "3/29/2025"
@@ -915,6 +1047,7 @@
    "Model": "ThinkPad L580",
    "Machine Types": "20LW, 20LX",
    "Announce Date": "2/6/2018",
+   "Platform": "",
    "Last Order Date": "6/30/2020",
    "End of Production Date": "7/30/2020",
    "End of Support Date": "7/30/2025"
@@ -923,6 +1056,7 @@
    "Model": "ThinkPad L590",
    "Machine Types": "20Q7, 20Q8",
    "Announce Date": "6/4/2019",
+   "Platform": "",
    "Last Order Date": "12/31/2020",
    "End of Production Date": "1/31/2021",
    "End of Support Date": "1/31/2026"
@@ -931,6 +1065,7 @@
    "Model": "ThinkPad P1",
    "Machine Types": "20MD, 20ME",
    "Announce Date": "8/28/2018",
+   "Platform": "",
    "Last Order Date": "3/31/2020",
    "End of Production Date": "4/30/2020",
    "End of Support Date": "4/30/2025"
@@ -939,6 +1074,7 @@
    "Model": "ThinkPad P1 Gen 2",
    "Machine Types": "20QT, 20QU",
    "Announce Date": "7/2/2019",
+   "Platform": "",
    "Last Order Date": "12/31/2020",
    "End of Production Date": "1/31/2021",
    "End of Support Date": "1/31/2026"
@@ -947,6 +1083,7 @@
    "Model": "ThinkPad P1 Gen 3",
    "Machine Types": "20TH, 20TJ",
    "Announce Date": "8/4/2020",
+   "Platform": "",
    "Last Order Date": "12/31/2021",
    "End of Production Date": "1/31/2022",
    "End of Support Date": "1/31/2027"
@@ -955,6 +1092,7 @@
    "Model": "ThinkPad P1 Gen 4",
    "Machine Types": "20Y3, 20Y4",
    "Announce Date": "6/8/2021",
+   "Platform": "",
    "Last Order Date": "9/30/2023",
    "End of Production Date": "10/30/2023",
    "End of Support Date": "10/30/2028"
@@ -963,6 +1101,7 @@
    "Model": "ThinkPad P1 Gen 5",
    "Machine Types": "21DC, 21DD",
    "Announce Date": "4/26/2022",
+   "Platform": "",
    "Last Order Date": "12/31/2023",
    "End of Production Date": "1/31/2024",
    "End of Support Date": "1/31/2029"
@@ -971,6 +1110,7 @@
    "Model": "ThinkPad P1 Gen 6",
    "Machine Types": "21FV, 21FW",
    "Announce Date": "6/7/2024",
+   "Platform": "",
    "Last Order Date": "12/31/2024",
    "End of Production Date": "1/31/2025",
    "End of Support Date": "1/31/2030"
@@ -979,6 +1119,7 @@
    "Model": "ThinkPad P1 Gen 7",
    "Machine Types": "21KV, 21KW",
    "Announce Date": "5/28/2024",
+   "Platform": "",
    "Last Order Date": "4/30/2026",
    "End of Production Date": "5/30/2026",
    "End of Support Date": "5/30/2031"
@@ -987,14 +1128,16 @@
    "Model": "ThinkPad P1 Gen 8",
    "Machine Types": "21Q8, 21Q9",
    "Announce Date": "9/25/2025",
+   "Platform": "Intel-ARL H45",
    "Last Order Date": "12/31/2026",
    "End of Production Date": "1/31/2027",
    "End of Support Date": "1/31/2032"
  },
  {
-   "Model": "ThinkPad P1 Gen 9 ",
+   "Model": "ThinkPad P1 Gen 9",
    "Machine Types": "21UE, 21UF",
    "Announce Date": "8/18/2026",
+   "Platform": "Intel-PTL-H484",
    "Last Order Date": "12/31/2027",
    "End of Production Date": "1/31/2028",
    "End of Support Date": "1/31/2033"
@@ -1003,6 +1146,7 @@
    "Model": "ThinkPad P14s Gen 1",
    "Machine Types": "20S4, 20S5",
    "Announce Date": "5/5/2020",
+   "Platform": "",
    "Last Order Date": "12/31/2022",
    "End of Production Date": "1/31/2023",
    "End of Support Date": "1/31/2028"
@@ -1011,6 +1155,7 @@
    "Model": "ThinkPad P14s Gen 1 AMD",
    "Machine Types": "20Y1, 20Y2",
    "Announce Date": "10/15/2020",
+   "Platform": "",
    "Last Order Date": "6/30/2022",
    "End of Production Date": "7/30/2022",
    "End of Support Date": "7/30/2027"
@@ -1019,6 +1164,7 @@
    "Model": "ThinkPad P14s Gen 2",
    "Machine Types": "20VW, 20VX",
    "Announce Date": "2/23/2021",
+   "Platform": "",
    "Last Order Date": "9/30/2023",
    "End of Production Date": "10/30/2023",
    "End of Support Date": "10/30/2028"
@@ -1027,6 +1173,7 @@
    "Model": "ThinkPad P14s Gen 2 AMD",
    "Machine Types": "21A0, 21A1",
    "Announce Date": "6/1/2021",
+   "Platform": "",
    "Last Order Date": "9/30/2023",
    "End of Production Date": "10/30/2023",
    "End of Support Date": "10/30/2028"
@@ -1035,6 +1182,7 @@
    "Model": "ThinkPad P14s Gen 3",
    "Machine Types": "21AK, 21AL",
    "Announce Date": "3/22/2022",
+   "Platform": "",
    "Last Order Date": "12/31/2024",
    "End of Production Date": "1/31/2025",
    "End of Support Date": "1/31/2030"
@@ -1043,6 +1191,7 @@
    "Model": "ThinkPad P14s Gen 3 AMD",
    "Machine Types": "21J5, 21J6",
    "Announce Date": "9/13/2022",
+   "Platform": "",
    "Last Order Date": "3/31/2024",
    "End of Production Date": "4/30/2024",
    "End of Support Date": "4/30/2029"
@@ -1051,6 +1200,7 @@
    "Model": "ThinkPad P14s Gen 4",
    "Machine Types": "21HF, 21HG",
    "Announce Date": "5/30/2023",
+   "Platform": "",
    "Last Order Date": "12/31/2025",
    "End of Production Date": "1/31/2026",
    "End of Support Date": "1/31/2031"
@@ -1059,6 +1209,7 @@
    "Model": "ThinkPad P14s Gen 4 AMD",
    "Machine Types": "21K5, 21K6",
    "Announce Date": "7/11/2023",
+   "Platform": "",
    "Last Order Date": "12/31/2024",
    "End of Production Date": "1/31/2025",
    "End of Support Date": "1/31/2030"
@@ -1067,6 +1218,7 @@
    "Model": "ThinkPad P14s Gen 5",
    "Machine Types": "21G2, 21G3",
    "Announce Date": "7/19/2024",
+   "Platform": "",
    "Last Order Date": "3/31/2026",
    "End of Production Date": "4/30/2026",
    "End of Support Date": "4/30/2031"
@@ -1075,6 +1227,7 @@
    "Model": "ThinkPad P14s Gen 5 AMD",
    "Machine Types": "21ME, 21MF",
    "Announce Date": "5/14/2024",
+   "Platform": "",
    "Last Order Date": "12/31/2025",
    "End of Production Date": "1/31/2026",
    "End of Support Date": "1/31/2031"
@@ -1083,6 +1236,7 @@
    "Model": "ThinkPad P14s Gen 6",
    "Machine Types": "21QT, 21QU",
    "Announce Date": "9/10/2025",
+   "Platform": "Intel-ARL H45",
    "Last Order Date": "12/31/2026",
    "End of Production Date": "1/31/2027",
    "End of Support Date": "1/31/2032"
@@ -1091,6 +1245,7 @@
    "Model": "ThinkPad P14s Gen 6 AMD",
    "Machine Types": "21QL, 21QM, 21RV",
    "Announce Date": "5/23/2025",
+   "Platform": "AMD-Krackan/Strix",
    "Last Order Date": "12/31/2026",
    "End of Production Date": "1/31/2027",
    "End of Support Date": "1/31/2032"
@@ -1099,22 +1254,34 @@
    "Model": "ThinkPad P14s Gen 7",
    "Machine Types": "21XJ, 21XK",
    "Announce Date": "5/29/2026",
-   "Last Order Date": "12/31/2027",
-   "End of Production Date": "1/31/2028",
-   "End of Support Date": "1/31/2033"
+   "Platform": "Intel-PTL-H484",
+   "Last Order Date": "3/27/2028",
+   "End of Production Date": "4/27/2028",
+   "End of Support Date": "4/27/2033"
  },
  {
    "Model": "ThinkPad P14s Gen 7 AMD",
    "Machine Types": "21X0, 21X1",
    "Announce Date": "5/7/2026",
-   "Last Order Date": "12/31/2027",
-   "End of Production Date": "1/31/2028",
-   "End of Support Date": "1/31/2033"
+   "Platform": "AMD-Gorgon-FP8",
+   "Last Order Date": "3/31/2028",
+   "End of Production Date": "4/30/2028",
+   "End of Support Date": "4/30/2033"
+ },
+ {
+   "Model": "ThinkPad P14s Gen 8 AMD",
+   "Machine Types": "",
+   "Announce Date": "",
+   "Platform": "AMD-Medusa-FP10",
+   "Last Order Date": "12/31/2028",
+   "End of Production Date": "1/31/2029",
+   "End of Support Date": "1/31/2034"
  },
  {
    "Model": "ThinkPad P15 Gen 1",
    "Machine Types": "20ST, 20SU",
    "Announce Date": "7/21/2020",
+   "Platform": "",
    "Last Order Date": "12/31/2022",
    "End of Production Date": "1/31/2023",
    "End of Support Date": "1/31/2028"
@@ -1123,6 +1290,7 @@
    "Model": "ThinkPad P15 Gen 2",
    "Machine Types": "20YQ, 20YR",
    "Announce Date": "6/8/2021",
+   "Platform": "",
    "Last Order Date": "6/30/2023",
    "End of Production Date": "7/30/2023",
    "End of Support Date": "7/30/2028"
@@ -1131,6 +1299,7 @@
    "Model": "ThinkPad P15s Gen 1",
    "Machine Types": "20T4, 20T5",
    "Announce Date": "5/5/2020",
+   "Platform": "",
    "Last Order Date": "12/31/2022",
    "End of Production Date": "1/31/2023",
    "End of Support Date": "1/31/2028"
@@ -1139,6 +1308,7 @@
    "Model": "ThinkPad P15s Gen 2",
    "Machine Types": "20W6, 20W7",
    "Announce Date": "2/23/2021",
+   "Platform": "",
    "Last Order Date": "9/30/2023",
    "End of Production Date": "10/30/2023",
    "End of Support Date": "10/30/2028"
@@ -1147,6 +1317,7 @@
    "Model": "ThinkPad P15v Gen 1",
    "Machine Types": "20RT, 20TQ",
    "Announce Date": "8/4/2020",
+   "Platform": "",
    "Last Order Date": "12/31/2022",
    "End of Production Date": "1/31/2023",
    "End of Support Date": "1/31/2028"
@@ -1155,6 +1326,7 @@
    "Model": "ThinkPad P15v Gen 2",
    "Machine Types": "21A9, 21AA",
    "Announce Date": "7/20/2021",
+   "Platform": "",
    "Last Order Date": "6/30/2023",
    "End of Production Date": "7/30/2023",
    "End of Support Date": "7/30/2028"
@@ -1163,6 +1335,7 @@
    "Model": "ThinkPad P15v Gen 3",
    "Machine Types": "21D8, 21D9",
    "Announce Date": "4/26/2022",
+   "Platform": "",
    "Last Order Date": "12/31/2023",
    "End of Production Date": "1/31/2024",
    "End of Support Date": "1/31/2029"
@@ -1171,6 +1344,7 @@
    "Model": "ThinkPad P15v Gen 3 AMD",
    "Machine Types": "21EM, 21EN",
    "Announce Date": "8/23/2022",
+   "Platform": "",
    "Last Order Date": "3/31/2024",
    "End of Production Date": "4/30/2024",
    "End of Support Date": "4/30/2029"
@@ -1179,6 +1353,7 @@
    "Model": "ThinkPad P16 Gen 1",
    "Machine Types": "21D6, 21D7",
    "Announce Date": "5/31/2022",
+   "Platform": "",
    "Last Order Date": "12/31/2023",
    "End of Production Date": "1/31/2024",
    "End of Support Date": "1/31/2029"
@@ -1187,6 +1362,7 @@
    "Model": "ThinkPad P16 Gen 2",
    "Machine Types": "21FA, 21FB",
    "Announce Date": "4/9/2024",
+   "Platform": "",
    "Last Order Date": "4/30/2026",
    "End of Production Date": "5/30/2026",
    "End of Support Date": "5/30/2031"
@@ -1195,6 +1371,7 @@
    "Model": "ThinkPad P16 Gen 3",
    "Machine Types": "21RQ, 21RR",
    "Announce Date": "9/22/2025",
+   "Platform": "Intel-ARL HX55",
    "Last Order Date": "11/30/2027",
    "End of Production Date": "12/30/2027",
    "End of Support Date": "12/30/2032"
@@ -1203,6 +1380,7 @@
    "Model": "ThinkPad P16s Gen 1",
    "Machine Types": "21BT, 21BU",
    "Announce Date": "3/22/2022",
+   "Platform": "",
    "Last Order Date": "12/31/2023",
    "End of Production Date": "1/31/2024",
    "End of Support Date": "1/31/2029"
@@ -1211,6 +1389,7 @@
    "Model": "ThinkPad P16s Gen 1 AMD",
    "Machine Types": "21CK, 21CL",
    "Announce Date": "7/19/2022",
+   "Platform": "",
    "Last Order Date": "3/31/2024",
    "End of Production Date": "4/30/2024",
    "End of Support Date": "4/30/2029"
@@ -1219,6 +1398,7 @@
    "Model": "ThinkPad P16s Gen 2",
    "Machine Types": "21HK, 21HL",
    "Announce Date": "10/15/2024",
+   "Platform": "",
    "Last Order Date": "12/31/2024",
    "End of Production Date": "1/31/2025",
    "End of Support Date": "1/31/2030"
@@ -1227,6 +1407,7 @@
    "Model": "ThinkPad P16s Gen 2 AMD",
    "Machine Types": "21K9, 21KA",
    "Announce Date": "9/17/2024",
+   "Platform": "",
    "Last Order Date": "12/31/2026",
    "End of Production Date": "1/31/2027",
    "End of Support Date": "1/31/2032"
@@ -1235,6 +1416,7 @@
    "Model": "ThinkPad P16s Gen 3",
    "Machine Types": "21KS, 21KT",
    "Announce Date": "10/15/2024",
+   "Platform": "",
    "Last Order Date": "3/31/2026",
    "End of Production Date": "4/30/2026",
    "End of Support Date": "4/30/2031"
@@ -1243,6 +1425,7 @@
    "Model": "ThinkPad P16s Gen 4",
    "Machine Types": "21QV, 21QW",
    "Announce Date": "5/23/2025",
+   "Platform": "Intel-ARL H45",
    "Last Order Date": "12/30/2026",
    "End of Production Date": "1/30/2027",
    "End of Support Date": "1/30/2032"
@@ -1251,6 +1434,7 @@
    "Model": "ThinkPad P16s Gen 4 AMD",
    "Machine Types": "21QR, 21QS, 21RX, 21RY",
    "Announce Date": "5/23/2025",
+   "Platform": "AMD-Krackan/Strix",
    "Last Order Date": "12/31/2026",
    "End of Production Date": "1/31/2027",
    "End of Support Date": "1/31/2032"
@@ -1259,22 +1443,25 @@
    "Model": "ThinkPad P16s Gen 5",
    "Machine Types": "21XE, 21XF",
    "Announce Date": "6/12/2026",
-   "Last Order Date": "12/31/2027",
-   "End of Production Date": "1/31/2028",
-   "End of Support Date": "1/31/2033"
+   "Platform": "Intel-PTL-H484",
+   "Last Order Date": "3/27/2028",
+   "End of Production Date": "4/27/2028",
+   "End of Support Date": "4/27/2033"
  },
  {
    "Model": "ThinkPad P16s Gen 5 AMD",
    "Machine Types": "21XG, 21XH",
    "Announce Date": "6/30/2026",
-   "Last Order Date": "12/31/2027",
-   "End of Production Date": "1/31/2028",
-   "End of Support Date": "1/31/2033"
+   "Platform": "AMD-Gorgon-FP8",
+   "Last Order Date": "4/16/2028",
+   "End of Production Date": "5/16/2028",
+   "End of Support Date": "5/16/2033"
  },
  {
    "Model": "ThinkPad P16v Gen 1",
    "Machine Types": "21FC, 21FD",
    "Announce Date": "8/22/2023",
+   "Platform": "",
    "Last Order Date": "12/31/2024",
    "End of Production Date": "1/31/2025",
    "End of Support Date": "1/31/2030"
@@ -1283,6 +1470,7 @@
    "Model": "ThinkPad P16v Gen 1 AMD",
    "Machine Types": "21FE, 21FF",
    "Announce Date": "9/27/2023",
+   "Platform": "",
    "Last Order Date": "9/30/2025",
    "End of Production Date": "10/30/2025",
    "End of Support Date": "10/30/2030"
@@ -1291,6 +1479,7 @@
    "Model": "ThinkPad P16v Gen 2",
    "Machine Types": "21KX, 21KY",
    "Announce Date": "4/23/2024",
+   "Platform": "",
    "Last Order Date": "4/30/2026",
    "End of Production Date": "5/30/2026",
    "End of Support Date": "5/30/2031"
@@ -1299,6 +1488,7 @@
    "Model": "ThinkPad P16v Gen 3",
    "Machine Types": "21RS, 21RT",
    "Announce Date": "9/30/2025",
+   "Platform": "Intel-ARL H45",
    "Last Order Date": "12/31/2027",
    "End of Production Date": "1/31/2028",
    "End of Support Date": "1/31/2033"
@@ -1307,6 +1497,7 @@
    "Model": "ThinkPad P17 Gen 1",
    "Machine Types": "20SN, 20SQ",
    "Announce Date": "7/28/2020",
+   "Platform": "",
    "Last Order Date": "12/31/2022",
    "End of Production Date": "1/31/2023",
    "End of Support Date": "1/31/2028"
@@ -1315,6 +1506,7 @@
    "Model": "ThinkPad P17 Gen 2",
    "Machine Types": "20YU, 20YV",
    "Announce Date": "6/15/2021",
+   "Platform": "",
    "Last Order Date": "6/30/2023",
    "End of Production Date": "7/30/2023",
    "End of Support Date": "7/30/2028"
@@ -1323,6 +1515,7 @@
    "Model": "ThinkPad P43s",
    "Machine Types": "20RH, 20RJ",
    "Announce Date": "7/23/2019",
+   "Platform": "",
    "Last Order Date": "12/31/2020",
    "End of Production Date": "1/31/2021",
    "End of Support Date": "1/31/2026"
@@ -1331,6 +1524,7 @@
    "Model": "ThinkPad P50s",
    "Machine Types": "20FK, 20FL",
    "Announce Date": "1/1/2016",
+   "Platform": "",
    "Last Order Date": "",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -1339,6 +1533,7 @@
    "Model": "ThinkPad P51",
    "Machine Types": "20HH, 20MM",
    "Announce Date": "3/31/2017",
+   "Platform": "",
    "Last Order Date": "2/29/2020",
    "End of Production Date": "3/29/2020",
    "End of Support Date": "3/29/2025"
@@ -1347,6 +1542,7 @@
    "Model": "ThinkPad P51s",
    "Machine Types": "20HB, 20JY",
    "Announce Date": "5/1/2017",
+   "Platform": "",
    "Last Order Date": "",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -1355,6 +1551,7 @@
    "Model": "ThinkPad P52",
    "Machine Types": "20M9, 20MA",
    "Announce Date": "6/19/2018",
+   "Platform": "",
    "Last Order Date": "3/31/2020",
    "End of Production Date": "4/30/2020",
    "End of Support Date": "4/30/2025"
@@ -1363,6 +1560,7 @@
    "Model": "ThinkPad P52s",
    "Machine Types": "20LB, 20LC",
    "Announce Date": "2/6/2018",
+   "Platform": "",
    "Last Order Date": "6/30/2020",
    "End of Production Date": "7/30/2020",
    "End of Support Date": "7/30/2025"
@@ -1371,6 +1569,7 @@
    "Model": "ThinkPad P53",
    "Machine Types": "20QN, 20QQ",
    "Announce Date": "7/23/2019",
+   "Platform": "",
    "Last Order Date": "12/31/2020",
    "End of Production Date": "1/31/2021",
    "End of Support Date": "1/31/2026"
@@ -1379,6 +1578,7 @@
    "Model": "ThinkPad P53s",
    "Machine Types": "20N6, 20N7",
    "Announce Date": "7/30/2019",
+   "Platform": "",
    "Last Order Date": "12/31/2020",
    "End of Production Date": "1/31/2021",
    "End of Support Date": "1/31/2026"
@@ -1387,6 +1587,7 @@
    "Model": "ThinkPad P71",
    "Machine Types": "20HK, 20HL",
    "Announce Date": "4/1/2017",
+   "Platform": "",
    "Last Order Date": "",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -1395,6 +1596,7 @@
    "Model": "ThinkPad P72",
    "Machine Types": "20MB, 20MC",
    "Announce Date": "9/4/2018",
+   "Platform": "",
    "Last Order Date": "3/31/2020",
    "End of Production Date": "4/30/2020",
    "End of Support Date": "4/30/2025"
@@ -1403,6 +1605,7 @@
    "Model": "ThinkPad P73",
    "Machine Types": "20QR, 20QS",
    "Announce Date": "8/13/2019",
+   "Platform": "",
    "Last Order Date": "12/31/2020",
    "End of Production Date": "1/31/2021",
    "End of Support Date": "1/31/2026"
@@ -1411,6 +1614,7 @@
    "Model": "ThinkPad T14 Gen 1",
    "Machine Types": "20S0, 20S1",
    "Announce Date": "5/5/2020",
+   "Platform": "",
    "Last Order Date": "12/31/2021",
    "End of Production Date": "1/31/2022",
    "End of Support Date": "1/31/2027"
@@ -1419,14 +1623,16 @@
    "Model": "ThinkPad T14 Gen 1 AMD",
    "Machine Types": "20UD, 20UE",
    "Announce Date": "6/2/2020",
+   "Platform": "",
    "Last Order Date": "6/30/2022",
    "End of Production Date": "7/30/2022",
    "End of Support Date": "7/30/2027"
  },
  {
    "Model": "ThinkPad T14 Gen 2",
-   "Machine Types": "20w0, 20w1",
+   "Machine Types": "20W0, 20W1",
    "Announce Date": "2/23/2021",
+   "Platform": "",
    "Last Order Date": "9/30/2023",
    "End of Production Date": "10/30/2023",
    "End of Support Date": "10/30/2028"
@@ -1435,6 +1641,7 @@
    "Model": "ThinkPad T14 Gen 2 AMD",
    "Machine Types": "20XK, 20XL",
    "Announce Date": "6/1/2021",
+   "Platform": "",
    "Last Order Date": "12/31/2022",
    "End of Production Date": "1/31/2023",
    "End of Support Date": "1/31/2028"
@@ -1443,6 +1650,7 @@
    "Model": "ThinkPad T14 Gen 3",
    "Machine Types": "21AH, 21AJ",
    "Announce Date": "8/30/2022",
+   "Platform": "",
    "Last Order Date": "12/31/2023",
    "End of Production Date": "1/31/2024",
    "End of Support Date": "1/31/2029"
@@ -1451,6 +1659,7 @@
    "Model": "ThinkPad T14 Gen 3 AMD",
    "Machine Types": "21CF, 21CG",
    "Announce Date": "7/19/2022",
+   "Platform": "",
    "Last Order Date": "3/31/2024",
    "End of Production Date": "4/30/2024",
    "End of Support Date": "4/30/2029"
@@ -1459,6 +1668,7 @@
    "Model": "ThinkPad T14 Gen 4",
    "Machine Types": "21HD, 21HE",
    "Announce Date": "4/26/2023",
+   "Platform": "",
    "Last Order Date": "12/31/2024",
    "End of Production Date": "1/31/2025",
    "End of Support Date": "1/31/2030"
@@ -1467,14 +1677,16 @@
    "Model": "ThinkPad T14 Gen 4 AMD",
    "Machine Types": "21K3, 21K4",
    "Announce Date": "7/11/2023",
+   "Platform": "",
    "Last Order Date": "12/31/2024",
    "End of Production Date": "1/31/2025",
    "End of Support Date": "1/31/2030"
  },
  {
-   "Model": "ThinkPad T14 Gen 5 ",
+   "Model": "ThinkPad T14 Gen 5",
    "Machine Types": "21ML, 21MM",
    "Announce Date": "4/16/2024",
+   "Platform": "",
    "Last Order Date": "12/31/2026",
    "End of Production Date": "1/31/2027",
    "End of Support Date": "1/31/2032"
@@ -1483,6 +1695,7 @@
    "Model": "ThinkPad T14 Gen 5 AMD",
    "Machine Types": "21MC, 21MD",
    "Announce Date": "6/11/2024",
+   "Platform": "AMD-Hawk Point",
    "Last Order Date": "9/30/2026",
    "End of Production Date": "10/30/2026",
    "End of Support Date": "10/30/2031"
@@ -1491,6 +1704,7 @@
    "Model": "ThinkPad T14 Gen 6",
    "Machine Types": "21QX, 21QY",
    "Announce Date": "3/18/2025",
+   "Platform": "Intel-ARL",
    "Last Order Date": "3/22/2027",
    "End of Production Date": "4/22/2027",
    "End of Support Date": "4/22/2032"
@@ -1499,6 +1713,7 @@
    "Model": "ThinkPad T14 Gen 6 AMD",
    "Machine Types": "21QJ, 21QK",
    "Announce Date": "5/22/2025",
+   "Platform": "AMD-Krackan",
    "Last Order Date": "12/31/2026",
    "End of Production Date": "1/31/2027",
    "End of Support Date": "1/31/2032"
@@ -1507,14 +1722,16 @@
    "Model": "ThinkPad T14 Gen 7",
    "Machine Types": "21WN, 21WQ",
    "Announce Date": "5/26/2026",
-   "Last Order Date": "2/29/2028",
-   "End of Production Date": "3/29/2028",
-   "End of Support Date": "3/29/2033"
+   "Platform": "Intel-PTL-H484",
+   "Last Order Date": "12/31/2027",
+   "End of Production Date": "1/31/2028",
+   "End of Support Date": "1/31/2033"
  },
  {
    "Model": "ThinkPad T14 Gen 7 AMD",
    "Machine Types": "21WV, 21WW, 22AL, 22AM",
    "Announce Date": "6/16/2026",
+   "Platform": "AMD-Gorgon-FP8",
    "Last Order Date": "12/31/2027",
    "End of Production Date": "1/31/2028",
    "End of Support Date": "1/31/2033"
@@ -1523,6 +1740,7 @@
    "Model": "ThinkPad T14s 2-in-1 Gen 1",
    "Machine Types": "21R3, 21R4",
    "Announce Date": "6/26/2025",
+   "Platform": "Intel-ARL",
    "Last Order Date": "12/31/2026",
    "End of Production Date": "1/31/2027",
    "End of Support Date": "1/31/2032"
@@ -1531,6 +1749,7 @@
    "Model": "ThinkPad T14s 2-in-1 Gen 2",
    "Machine Types": "21YY, 22A0",
    "Announce Date": "5/26/2026",
+   "Platform": "Intel-PTL-H484",
    "Last Order Date": "12/31/2027",
    "End of Production Date": "1/31/2028",
    "End of Support Date": "1/31/2033"
@@ -1539,6 +1758,7 @@
    "Model": "ThinkPad T14s Gen 1",
    "Machine Types": "20T0, 20T1",
    "Announce Date": "5/22/2020",
+   "Platform": "",
    "Last Order Date": "12/31/2021",
    "End of Production Date": "1/31/2022",
    "End of Support Date": "1/31/2027"
@@ -1547,6 +1767,7 @@
    "Model": "ThinkPad T14s Gen 1 AMD",
    "Machine Types": "20UH, 20UJ",
    "Announce Date": "6/2/2020",
+   "Platform": "",
    "Last Order Date": "6/30/2022",
    "End of Production Date": "7/30/2022",
    "End of Support Date": "7/30/2027"
@@ -1555,6 +1776,7 @@
    "Model": "ThinkPad T14s Gen 2",
    "Machine Types": "20WN, 20WN",
    "Announce Date": "3/22/2021",
+   "Platform": "",
    "Last Order Date": "9/30/2023",
    "End of Production Date": "10/30/2023",
    "End of Support Date": "10/30/2028"
@@ -1563,6 +1785,7 @@
    "Model": "ThinkPad T14s Gen 2 AMD",
    "Machine Types": "20XF, 20XG",
    "Announce Date": "7/31/2021",
+   "Platform": "",
    "Last Order Date": "12/31/2022",
    "End of Production Date": "1/31/2023",
    "End of Support Date": "1/31/2028"
@@ -1571,6 +1794,7 @@
    "Model": "ThinkPad T14s Gen 3",
    "Machine Types": "21BR, 21BS",
    "Announce Date": "4/12/2022",
+   "Platform": "",
    "Last Order Date": "12/31/2024",
    "End of Production Date": "1/31/2025",
    "End of Support Date": "1/31/2030"
@@ -1579,6 +1803,7 @@
    "Model": "ThinkPad T14s Gen 3 AMD",
    "Machine Types": "21CQ, 21CR",
    "Announce Date": "7/19/2022",
+   "Platform": "",
    "Last Order Date": "3/31/2024",
    "End of Production Date": "4/30/2024",
    "End of Support Date": "4/30/2029"
@@ -1587,6 +1812,7 @@
    "Model": "ThinkPad T14s Gen 4",
    "Machine Types": "21F6, 21F7",
    "Announce Date": "9/26/2023",
+   "Platform": "",
    "Last Order Date": "3/31/2025",
    "End of Production Date": "4/30/2025",
    "End of Support Date": "4/30/2030"
@@ -1595,6 +1821,7 @@
    "Model": "ThinkPad T14s Gen 4 AMD",
    "Machine Types": "21F8, 21F9",
    "Announce Date": "8/25/2023",
+   "Platform": "",
    "Last Order Date": "12/31/2025",
    "End of Production Date": "1/31/2026",
    "End of Support Date": "1/31/2031"
@@ -1603,6 +1830,7 @@
    "Model": "ThinkPad T14s Gen 5",
    "Machine Types": "21LS, 21LT",
    "Announce Date": "9/3/2024",
+   "Platform": "",
    "Last Order Date": "12/31/2025",
    "End of Production Date": "1/31/2026",
    "End of Support Date": "1/31/2031"
@@ -1611,14 +1839,16 @@
    "Model": "ThinkPad T14s Gen 6",
    "Machine Types": "21N1, 21N2",
    "Announce Date": "9/19/2024",
+   "Platform": "Intel-LNL/ARL",
    "Last Order Date": "12/31/2026",
    "End of Production Date": "1/31/2027",
    "End of Support Date": "1/31/2032"
  },
  {
-   "Model": "ThinkPad T14s Gen 6 AMD ",
+   "Model": "ThinkPad T14s Gen 6 AMD",
    "Machine Types": "21M1, 21M2",
    "Announce Date": "10/23/2024",
+   "Platform": "AMD-Krackan",
    "Last Order Date": "12/31/2026",
    "End of Production Date": "1/31/2027",
    "End of Support Date": "1/31/2032"
@@ -1627,22 +1857,34 @@
    "Model": "ThinkPad T14s Gen 7",
    "Machine Types": "21YU, 21YV",
    "Announce Date": "5/26/2026",
-   "Last Order Date": "4/30/2028",
-   "End of Production Date": "5/30/2028",
-   "End of Support Date": "5/30/2033"
- },
- {
-   "Model": "ThinkPad T14s Gen 7 AMD",
-   "Machine Types": "21YW, 21YX",
-   "Announce Date": "5/13/2026",
+   "Platform": "Intel-PTL-H484",
    "Last Order Date": "12/31/2027",
    "End of Production Date": "1/31/2028",
    "End of Support Date": "1/31/2033"
  },
  {
+   "Model": "ThinkPad T14s Gen 7 AMD",
+   "Machine Types": "21YW, 21YX",
+   "Announce Date": "5/13/2026",
+   "Platform": "AMD-Gorgon-FP8",
+   "Last Order Date": "12/31/2027",
+   "End of Production Date": "1/31/2028",
+   "End of Support Date": "1/31/2033"
+ },
+ {
+   "Model": "ThinkPad T14s Gen 7 QC",
+   "Machine Types": "22A7, 22A8",
+   "Announce Date": "8/28/2026",
+   "Platform": "QC-Kalambo",
+   "Last Order Date": "4/30/2028",
+   "End of Production Date": "5/30/2028",
+   "End of Support Date": "5/30/2033"
+ },
+ {
    "Model": "ThinkPad T15 Gen 1",
    "Machine Types": "20S6, 20S7",
    "Announce Date": "5/5/2020",
+   "Platform": "",
    "Last Order Date": "12/31/2021",
    "End of Production Date": "1/31/2022",
    "End of Support Date": "1/31/2027"
@@ -1651,6 +1893,7 @@
    "Model": "ThinkPad T15 Gen 2",
    "Machine Types": "20W4, 20W5",
    "Announce Date": "2/23/2021",
+   "Platform": "",
    "Last Order Date": "9/30/2023",
    "End of Production Date": "10/30/2023",
    "End of Support Date": "10/30/2028"
@@ -1659,6 +1902,7 @@
    "Model": "ThinkPad T15g Gen 1",
    "Machine Types": "20UR, 20US",
    "Announce Date": "8/25/2020",
+   "Platform": "",
    "Last Order Date": "12/31/2022",
    "End of Production Date": "1/31/2023",
    "End of Support Date": "1/31/2028"
@@ -1667,6 +1911,7 @@
    "Model": "ThinkPad T15g Gen 2",
    "Machine Types": "20YS, 20YT",
    "Announce Date": "6/8/2021",
+   "Platform": "",
    "Last Order Date": "6/30/2023",
    "End of Production Date": "7/30/2023",
    "End of Support Date": "7/30/2028"
@@ -1675,6 +1920,7 @@
    "Model": "ThinkPad T15p Gen 1",
    "Machine Types": "20TM, 20TN",
    "Announce Date": "8/4/2020",
+   "Platform": "",
    "Last Order Date": "12/31/2022",
    "End of Production Date": "1/31/2023",
    "End of Support Date": "1/31/2028"
@@ -1683,6 +1929,7 @@
    "Model": "ThinkPad T15p Gen 2",
    "Machine Types": "21A7, 21A8",
    "Announce Date": "7/20/2021",
+   "Platform": "",
    "Last Order Date": "6/30/2023",
    "End of Production Date": "7/30/2023",
    "End of Support Date": "7/30/2028"
@@ -1691,14 +1938,16 @@
    "Model": "ThinkPad T15p Gen 3",
    "Machine Types": "21DA, 21DB",
    "Announce Date": "4/26/2022",
+   "Platform": "",
    "Last Order Date": "12/31/2023",
    "End of Production Date": "1/31/2024",
    "End of Support Date": "1/31/2029"
  },
  {
    "Model": "ThinkPad T16 Gen 1",
-   "Machine Types": "21 BW, 21BV",
+   "Machine Types": "21BW, 21BV",
    "Announce Date": "5/31/2022",
+   "Platform": "",
    "Last Order Date": "12/31/2023",
    "End of Production Date": "1/31/2024",
    "End of Support Date": "1/31/2029"
@@ -1707,6 +1956,7 @@
    "Model": "ThinkPad T16 Gen 1 AMD",
    "Machine Types": "21CH, 21CJ",
    "Announce Date": "7/19/2022",
+   "Platform": "",
    "Last Order Date": "3/31/2024",
    "End of Production Date": "4/30/2024",
    "End of Support Date": "4/30/2029"
@@ -1715,6 +1965,7 @@
    "Model": "ThinkPad T16 Gen 2",
    "Machine Types": "21HH, 21HJ",
    "Announce Date": "4/25/2023",
+   "Platform": "",
    "Last Order Date": "12/31/2024",
    "End of Production Date": "1/31/2025",
    "End of Support Date": "1/31/2030"
@@ -1723,6 +1974,7 @@
    "Model": "ThinkPad T16 Gen 2 AMD",
    "Machine Types": "21K7, 21K8",
    "Announce Date": "7/26/2024",
+   "Platform": "AMD-Phoenix",
    "Last Order Date": "7/22/2026",
    "End of Production Date": "8/22/2026",
    "End of Support Date": "8/22/2031"
@@ -1731,6 +1983,7 @@
    "Model": "ThinkPad T16 Gen 3",
    "Machine Types": "21MN, 21MQ",
    "Announce Date": "4/16/2024",
+   "Platform": "",
    "Last Order Date": "12/31/2025",
    "End of Production Date": "1/31/2026",
    "End of Support Date": "1/31/2031"
@@ -1739,6 +1992,7 @@
    "Model": "ThinkPad T16 Gen 4",
    "Machine Types": "21QE, 21QF",
    "Announce Date": "6/10/2025",
+   "Platform": "Intel-ARL",
    "Last Order Date": "7/31/2027",
    "End of Production Date": "8/31/2027",
    "End of Support Date": "8/31/2032"
@@ -1747,6 +2001,7 @@
    "Model": "ThinkPad T16 Gen 4 AMD",
    "Machine Types": "21QN, 21QQ",
    "Announce Date": "6/17/2025",
+   "Platform": "AMD-Krackan",
    "Last Order Date": "12/31/2026",
    "End of Production Date": "1/31/2027",
    "End of Support Date": "1/31/2032"
@@ -1755,14 +2010,16 @@
    "Model": "ThinkPad T16 Gen 5",
    "Machine Types": "21WT, 21WU",
    "Announce Date": "5/26/2026",
-   "Last Order Date": "12/31/2028",
-   "End of Production Date": "1/31/2029",
-   "End of Support Date": "1/31/2034"
+   "Platform": "Intel-PTL-H484",
+   "Last Order Date": "12/31/2027",
+   "End of Production Date": "1/31/2028",
+   "End of Support Date": "1/31/2033"
  },
  {
    "Model": "ThinkPad T16 Gen 5 AMD",
    "Machine Types": "21WX, 21WY, 22AN, 22AQ",
    "Announce Date": "6/16/2026",
+   "Platform": "AMD-Gorgon-FP8",
    "Last Order Date": "12/31/2027",
    "End of Production Date": "1/31/2028",
    "End of Support Date": "1/31/2033"
@@ -1771,6 +2028,7 @@
    "Model": "ThinkPad T16g Gen 3",
    "Machine Types": "21V5, 21V6",
    "Announce Date": "12/26/2025",
+   "Platform": "Intel-ARL HX55",
    "Last Order Date": "3/31/2028",
    "End of Production Date": "4/30/2028",
    "End of Support Date": "4/30/2033"
@@ -1779,6 +2037,7 @@
    "Model": "ThinkPad T1g Gen 8",
    "Machine Types": "21TD, 21TE",
    "Announce Date": "9/25/2025",
+   "Platform": "",
    "Last Order Date": "",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -1787,6 +2046,7 @@
    "Model": "ThinkPad T1g Gen 9",
    "Machine Types": "21UG, 21UH",
    "Announce Date": "12/26/2025",
+   "Platform": "Intel-PTL-H484",
    "Last Order Date": "12/31/2027",
    "End of Production Date": "1/31/2028",
    "End of Support Date": "1/31/2033"
@@ -1795,6 +2055,7 @@
    "Model": "ThinkPad T470",
    "Machine Types": "20HD, 20HE, 20JM, 20JN",
    "Announce Date": "1/31/2017",
+   "Platform": "",
    "Last Order Date": "2/29/2020",
    "End of Production Date": "3/29/2020",
    "End of Support Date": "3/29/2025"
@@ -1803,6 +2064,7 @@
    "Model": "ThinkPad T470s",
    "Machine Types": "20HF, 20HG, 20JS, 20JT",
    "Announce Date": "2/14/2017",
+   "Platform": "",
    "Last Order Date": "2/29/2020",
    "End of Production Date": "3/29/2020",
    "End of Support Date": "3/29/2025"
@@ -1811,6 +2073,7 @@
    "Model": "ThinkPad T480",
    "Machine Types": "20L5, 20L6",
    "Announce Date": "2/6/2018",
+   "Platform": "",
    "Last Order Date": "6/30/2020",
    "End of Production Date": "7/30/2020",
    "End of Support Date": "7/30/2025"
@@ -1819,6 +2082,7 @@
    "Model": "ThinkPad T480s",
    "Machine Types": "20L7, 20L8",
    "Announce Date": "1/29/2018",
+   "Platform": "",
    "Last Order Date": "6/30/2020",
    "End of Production Date": "7/30/2020",
    "End of Support Date": "7/30/2025"
@@ -1827,6 +2091,7 @@
    "Model": "ThinkPad T490",
    "Machine Types": "20N2, 20N3, 20RX, 20RY",
    "Announce Date": "3/19/2019",
+   "Platform": "",
    "Last Order Date": "10/21/2019",
    "End of Production Date": "11/21/2019",
    "End of Support Date": "11/21/2024"
@@ -1835,6 +2100,7 @@
    "Model": "ThinkPad T490s",
    "Machine Types": "20NX, 20NY",
    "Announce Date": "3/19/2019",
+   "Platform": "",
    "Last Order Date": "12/31/2020",
    "End of Production Date": "1/31/2021",
    "End of Support Date": "1/31/2026"
@@ -1843,6 +2109,7 @@
    "Model": "ThinkPad T495",
    "Machine Types": "20NJ, 20NK",
    "Announce Date": "5/28/2019",
+   "Platform": "",
    "Last Order Date": "3/31/2021",
    "End of Production Date": "4/30/2021",
    "End of Support Date": "4/30/2026"
@@ -1851,6 +2118,7 @@
    "Model": "ThinkPad T495s",
    "Machine Types": "20AK, 20QJ",
    "Announce Date": "6/4/2019",
+   "Platform": "",
    "Last Order Date": "12/31/2020",
    "End of Production Date": "1/31/2021",
    "End of Support Date": "1/31/2026"
@@ -1859,6 +2127,7 @@
    "Model": "ThinkPad T580",
    "Machine Types": "20L9, 20LA",
    "Announce Date": "2/6/2018",
+   "Platform": "",
    "Last Order Date": "6/30/2020",
    "End of Production Date": "7/30/2020",
    "End of Support Date": "7/30/2025"
@@ -1867,14 +2136,25 @@
    "Model": "ThinkPad T590",
    "Machine Types": "20N4, 20N5",
    "Announce Date": "3/19/2019",
+   "Platform": "",
    "Last Order Date": "12/31/2020",
    "End of Production Date": "1/31/2021",
    "End of Support Date": "1/31/2026"
  },
  {
+   "Model": "ThinkPad X1 2-in-1 Gen 9",
+   "Machine Types": "21KE, 21KF",
+   "Announce Date": "9/3/2024",
+   "Platform": "",
+   "Last Order Date": "12/31/2025",
+   "End of Production Date": "1/31/2026",
+   "End of Support Date": "1/31/2031"
+ },
+ {
    "Model": "ThinkPad X1 2-in-1 Gen 10",
    "Machine Types": "21NU, 21NV, 21Q0, 21Q1",
    "Announce Date": "2/21/2025",
+   "Platform": "Intel-ARL/LNL",
    "Last Order Date": "12/31/2026",
    "End of Production Date": "1/31/2027",
    "End of Support Date": "1/31/2032"
@@ -1883,54 +2163,7 @@
    "Model": "ThinkPad X1 2-in-1 Gen 11",
    "Machine Types": "21V9, 21VA",
    "Announce Date": "5/12/2026",
-   "Last Order Date": "12/31/2027",
-   "End of Production Date": "1/31/2028",
-   "End of Support Date": "1/31/2033"
- },
- {
-   "Model": "ThinkPad X1 2-in-1 Gen 9",
-   "Machine Types": "21KE, 21KF",
-   "Announce Date": "9/3/2024",
-   "Last Order Date": "12/31/2025",
-   "End of Production Date": "1/31/2026",
-   "End of Support Date": "1/31/2031"
- },
- {
-   "Model": "ThinkPad X1 Carbon Gen 10",
-   "Machine Types": "21CB, 21CC",
-   "Announce Date": "3/15/2022",
-   "Last Order Date": "12/31/2023",
-   "End of Production Date": "1/31/2024",
-   "End of Support Date": "1/31/2029"
- },
- {
-   "Model": "ThinkPad X1 Carbon Gen 11",
-   "Machine Types": "21HM, 21HN",
-   "Announce Date": "11/2/2024",
-   "Last Order Date": "12/31/2024",
-   "End of Production Date": "1/31/2025",
-   "End of Support Date": "1/31/2030"
- },
- {
-   "Model": "ThinkPad X1 Carbon Gen 12",
-   "Machine Types": "21KC, 21KD",
-   "Announce Date": "9/3/2024",
-   "Last Order Date": "12/31/2025",
-   "End of Production Date": "1/31/2026",
-   "End of Support Date": "1/31/2031"
- },
- {
-   "Model": "ThinkPad X1 Carbon Gen 13",
-   "Machine Types": "21NS, 21NT, 21NX, 21NY",
-   "Announce Date": "3/6/2026",
-   "Last Order Date": "12/31/2026",
-   "End of Production Date": "1/31/2027",
-   "End of Support Date": "1/31/2032"
- },
- {
-   "Model": "ThinkPad X1 Carbon Gen 14 ",
-   "Machine Types": "21V7, 21V8",
-   "Announce Date": "5/12/2026",
+   "Platform": "Intel-PTL-H484",
    "Last Order Date": "12/31/2027",
    "End of Production Date": "1/31/2028",
    "End of Support Date": "1/31/2033"
@@ -1939,6 +2172,7 @@
    "Model": "ThinkPad X1 Carbon Gen 2",
    "Machine Types": "20A7, 20A8",
    "Announce Date": "1/1/2014",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -1947,6 +2181,7 @@
    "Model": "ThinkPad X1 Carbon Gen 3",
    "Machine Types": "20BS, 20BT",
    "Announce Date": "1/1/2015",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -1955,6 +2190,7 @@
    "Model": "ThinkPad X1 Carbon Gen 4",
    "Machine Types": "20FB, 20FC",
    "Announce Date": "2/1/2016",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -1963,6 +2199,7 @@
    "Model": "ThinkPad X1 Carbon Gen 5",
    "Machine Types": "20HQ, 20HR, 20K3, 20K4",
    "Announce Date": "2/1/2017",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -1971,6 +2208,7 @@
    "Model": "ThinkPad X1 Carbon Gen 6",
    "Machine Types": "20KG, 20KH",
    "Announce Date": "2/6/2018",
+   "Platform": "",
    "Last Order Date": "6/30/2020",
    "End of Production Date": "7/30/2020",
    "End of Support Date": "7/30/2025"
@@ -1979,6 +2217,7 @@
    "Model": "ThinkPad X1 Carbon Gen 7",
    "Machine Types": "20QD, 20QE, 20R1, 20R2",
    "Announce Date": "6/18/2019",
+   "Platform": "",
    "Last Order Date": "12/31/2020",
    "End of Production Date": "1/31/2021",
    "End of Support Date": "1/31/2026"
@@ -1987,6 +2226,7 @@
    "Model": "ThinkPad X1 Carbon Gen 8",
    "Machine Types": "20U9, 20UA",
    "Announce Date": "4/28/2020",
+   "Platform": "",
    "Last Order Date": "12/31/2021",
    "End of Production Date": "1/31/2022",
    "End of Support Date": "1/31/2027"
@@ -1995,14 +2235,61 @@
    "Model": "ThinkPad X1 Carbon Gen 9",
    "Machine Types": "20XW, 20XX",
    "Announce Date": "3/2/2021",
+   "Platform": "",
    "Last Order Date": "9/30/2023",
    "End of Production Date": "10/30/2023",
    "End of Support Date": "10/30/2028"
  },
  {
+   "Model": "ThinkPad X1 Carbon Gen 10",
+   "Machine Types": "21CB, 21CC",
+   "Announce Date": "3/15/2022",
+   "Platform": "",
+   "Last Order Date": "12/31/2023",
+   "End of Production Date": "1/31/2024",
+   "End of Support Date": "1/31/2029"
+ },
+ {
+   "Model": "ThinkPad X1 Carbon Gen 11",
+   "Machine Types": "21HM, 21HN",
+   "Announce Date": "11/2/2024",
+   "Platform": "",
+   "Last Order Date": "12/31/2024",
+   "End of Production Date": "1/31/2025",
+   "End of Support Date": "1/31/2030"
+ },
+ {
+   "Model": "ThinkPad X1 Carbon Gen 12",
+   "Machine Types": "21KC, 21KD",
+   "Announce Date": "9/3/2024",
+   "Platform": "",
+   "Last Order Date": "12/31/2025",
+   "End of Production Date": "1/31/2026",
+   "End of Support Date": "1/31/2031"
+ },
+ {
+   "Model": "ThinkPad X1 Carbon Gen 13",
+   "Machine Types": "21NS, 21NT, 21NX, 21NY",
+   "Announce Date": "3/6/2026",
+   "Platform": "Intel-LNL/ARL",
+   "Last Order Date": "12/31/2026",
+   "End of Production Date": "1/31/2027",
+   "End of Support Date": "1/31/2032"
+ },
+ {
+   "Model": "ThinkPad X1 Carbon Gen 14",
+   "Machine Types": "21V7, 21V8",
+   "Announce Date": "5/12/2026",
+   "Platform": "Intel-PTL-H484",
+   "Last Order Date": "12/31/2027",
+   "End of Production Date": "1/31/2028",
+   "End of Support Date": "1/31/2033"
+ },
+ {
    "Model": "ThinkPad X1 Extreme",
    "Machine Types": "20MF, 20MG",
    "Announce Date": "8/28/2018",
+   "Platform": "",
    "Last Order Date": "6/30/2020",
    "End of Production Date": "7/30/2020",
    "End of Support Date": "7/30/2025"
@@ -2011,6 +2298,7 @@
    "Model": "ThinkPad X1 Extreme Gen 2",
    "Machine Types": "20QV, 20QW",
    "Announce Date": "7/16/2019",
+   "Platform": "",
    "Last Order Date": "12/31/2020",
    "End of Production Date": "1/31/2021",
    "End of Support Date": "1/31/2026"
@@ -2019,6 +2307,7 @@
    "Model": "ThinkPad X1 Extreme Gen 3",
    "Machine Types": "20TK, 20TL",
    "Announce Date": "8/4/2020",
+   "Platform": "",
    "Last Order Date": "12/31/2021",
    "End of Production Date": "1/31/2022",
    "End of Support Date": "1/31/2027"
@@ -2027,6 +2316,7 @@
    "Model": "ThinkPad X1 Extreme Gen 4",
    "Machine Types": "20Y5, 20Y6",
    "Announce Date": "7/20/2021",
+   "Platform": "",
    "Last Order Date": "6/30/2023",
    "End of Production Date": "7/30/2023",
    "End of Support Date": "7/30/2028"
@@ -2035,14 +2325,16 @@
    "Model": "ThinkPad X1 Extreme Gen 5",
    "Machine Types": "21DE, 21DF",
    "Announce Date": "7/12/2022",
+   "Platform": "",
    "Last Order Date": "3/31/2023",
    "End of Production Date": "4/30/2023",
    "End of Support Date": "4/30/2028"
  },
  {
-   "Model": "ThinkPad X1 Fold 16 Gen 1 ",
+   "Model": "ThinkPad X1 Fold 16 Gen 1",
    "Machine Types": "21ES, 21ET",
    "Announce Date": "4/25/2023",
+   "Platform": "",
    "Last Order Date": "6/30/2024",
    "End of Production Date": "7/30/2024",
    "End of Support Date": "7/30/2029"
@@ -2051,6 +2343,7 @@
    "Model": "ThinkPad X1 Fold Gen 1",
    "Machine Types": "20RK, 20RL",
    "Announce Date": "9/1/2020",
+   "Platform": "",
    "Last Order Date": "9/30/2022",
    "End of Production Date": "10/30/2022",
    "End of Support Date": "10/30/2027"
@@ -2059,6 +2352,7 @@
    "Model": "ThinkPad X1 Nano Gen 1",
    "Machine Types": "20UN, 20UQ",
    "Announce Date": "12/8/2020",
+   "Platform": "",
    "Last Order Date": "12/31/2022",
    "End of Production Date": "1/31/2023",
    "End of Support Date": "1/31/2028"
@@ -2067,6 +2361,7 @@
    "Model": "ThinkPad X1 Nano Gen 2",
    "Machine Types": "21E8, 21E9",
    "Announce Date": "4/29/2022",
+   "Platform": "",
    "Last Order Date": "12/31/2023",
    "End of Production Date": "1/31/2024",
    "End of Support Date": "1/31/2029"
@@ -2075,6 +2370,7 @@
    "Model": "ThinkPad X1 Nano Gen 3",
    "Machine Types": "21K1, 21K2",
    "Announce Date": "4/19/2023",
+   "Platform": "",
    "Last Order Date": "3/31/2024",
    "End of Production Date": "4/30/2024",
    "End of Support Date": "4/30/2029"
@@ -2083,6 +2379,7 @@
    "Model": "ThinkPad X1 Tablet Gen 3",
    "Machine Types": "20KJ, 20KK",
    "Announce Date": "3/27/2018",
+   "Platform": "",
    "Last Order Date": "6/30/2021",
    "End of Production Date": "7/30/2021",
    "End of Support Date": "7/30/2026"
@@ -2091,6 +2388,7 @@
    "Model": "ThinkPad X1 Titanium Yoga Gen 1",
    "Machine Types": "20QA, 20QB",
    "Announce Date": "2/9/2021",
+   "Platform": "",
    "Last Order Date": "1/31/2023",
    "End of Production Date": "2/28/2023",
    "End of Support Date": "2/28/2028"
@@ -2099,6 +2397,7 @@
    "Model": "ThinkPad X1 Yoga Gen 1",
    "Machine Types": "1286, 1291, 1292, 1293, 1294, 1295, 1296, 20FQ, 20FR",
    "Announce Date": "2/1/2017",
+   "Platform": "",
    "Last Order Date": " ",
    "End of Production Date": "",
    "End of Support Date": ""
@@ -2107,6 +2406,7 @@
    "Model": "ThinkPad X1 Yoga Gen 3",
    "Machine Types": "20LD, 20LF",
    "Announce Date": "2/6/2018",
+   "Platform": "",
    "Last Order Date": "12/31/2023",
    "End of Production Date": "1/31/2024",
    "End of Support Date": "1/31/2029"
@@ -2115,6 +2415,7 @@
    "Model": "ThinkPad X1 Yoga Gen 4",
    "Machine Types": "20QF, 20QG, 20SA, 20SB",
    "Announce Date": "6/18/2019",
+   "Platform": "",
    "Last Order Date": "12/31/2020",
    "End of Production Date": "1/31/2021",
    "End of Support Date": "1/31/2026"
@@ -2123,6 +2424,7 @@
    "Model": "ThinkPad X1 Yoga Gen 5",
    "Machine Types": "20UB, 20UC",
    "Announce Date": "4/28/2020",
+   "Platform": "",
    "Last Order Date": "12/31/2021",
    "End of Production Date": "1/31/2022",
    "End of Support Date": "1/31/2027"
@@ -2131,6 +2433,7 @@
    "Model": "ThinkPad X1 Yoga Gen 6",
    "Machine Types": "20XY, 20Y0",
    "Announce Date": "3/2/2021",
+   "Platform": "",
    "Last Order Date": "9/30/2023",
    "End of Production Date": "10/30/2023",
    "End of Support Date": "10/30/2028"
@@ -2139,6 +2442,7 @@
    "Model": "ThinkPad X1 Yoga Gen 7",
    "Machine Types": "21CD, 21CE",
    "Announce Date": "3/15/2022",
+   "Platform": "",
    "Last Order Date": "12/31/2022",
    "End of Production Date": "1/31/2023",
    "End of Support Date": "1/31/2028"
@@ -2147,6 +2451,7 @@
    "Model": "ThinkPad X1 Yoga Gen 8",
    "Machine Types": "21HQ, 21HR",
    "Announce Date": "9/26/2023",
+   "Platform": "",
    "Last Order Date": "6/30/2025",
    "End of Production Date": "7/30/2025",
    "End of Support Date": "7/30/2030"
@@ -2155,22 +2460,25 @@
    "Model": "ThinkPad X12 Gen 1 Detachable",
    "Machine Types": "20UV, 20UW",
    "Announce Date": "7/4/2023",
-   "Last Order Date": "9/30/2024",
-   "End of Production Date": "10/30/2024",
-   "End of Support Date": "10/30/2029"
+   "Platform": "Intel-PTL-H404",
+   "Last Order Date": "9/30/2028",
+   "End of Production Date": "10/30/2028",
+   "End of Support Date": "10/30/2033"
  },
  {
    "Model": "ThinkPad X12 Gen 2 Detachable",
    "Machine Types": "21LK, 21LL",
    "Announce Date": "6/10/2024",
+   "Platform": "Intel-MTL",
    "Last Order Date": "9/30/2026",
    "End of Production Date": "10/30/2026",
    "End of Support Date": "10/30/2031"
  },
  {
-   "Model": "ThinkPad X13 2-in1 Gen 5",
+   "Model": "ThinkPad X13 2-in-1 Gen 5",
    "Machine Types": "21LW, 21LX",
    "Announce Date": "4/2/2024",
+   "Platform": "",
    "Last Order Date": "12/31/2025",
    "End of Production Date": "1/31/2026",
    "End of Support Date": "1/31/2031"
@@ -2179,6 +2487,7 @@
    "Model": "ThinkPad X13 Gen 1",
    "Machine Types": "20T2, 20T3",
    "Announce Date": "5/22/2020",
+   "Platform": "",
    "Last Order Date": "12/31/2021",
    "End of Production Date": "1/31/2022",
    "End of Support Date": "1/31/2027"
@@ -2187,6 +2496,7 @@
    "Model": "ThinkPad X13 Gen 1 AMD",
    "Machine Types": "20UF, 20UG",
    "Announce Date": "6/2/2020",
+   "Platform": "",
    "Last Order Date": "6/30/2022",
    "End of Production Date": "7/30/2022",
    "End of Support Date": "7/30/2027"
@@ -2195,6 +2505,7 @@
    "Model": "ThinkPad X13 Gen 2",
    "Machine Types": "20WK, 20WL",
    "Announce Date": "3/22/2021",
+   "Platform": "",
    "Last Order Date": "9/30/2023",
    "End of Production Date": "10/30/2023",
    "End of Support Date": "10/30/2028"
@@ -2203,6 +2514,7 @@
    "Model": "ThinkPad X13 Gen 2 AMD",
    "Machine Types": "20XH, 20XJ",
    "Announce Date": "7/31/2021",
+   "Platform": "",
    "Last Order Date": "9/30/2023",
    "End of Production Date": "10/30/2023",
    "End of Support Date": "10/30/2028"
@@ -2211,6 +2523,7 @@
    "Model": "ThinkPad X13 Gen 3",
    "Machine Types": "21BN, 21BQ",
    "Announce Date": "4/12/2022",
+   "Platform": "",
    "Last Order Date": "12/31/2023",
    "End of Production Date": "1/31/2024",
    "End of Support Date": "1/31/2029"
@@ -2219,6 +2532,7 @@
    "Model": "ThinkPad X13 Gen 3 AMD",
    "Machine Types": "21CM, 21CN",
    "Announce Date": "9/30/2022",
+   "Platform": "",
    "Last Order Date": "3/31/2024",
    "End of Production Date": "4/30/2024",
    "End of Support Date": "4/30/2029"
@@ -2227,6 +2541,7 @@
    "Model": "ThinkPad X13 Gen 4",
    "Machine Types": "21EX, 21EY",
    "Announce Date": "5/9/2023",
+   "Platform": "",
    "Last Order Date": "12/31/2024",
    "End of Production Date": "1/31/2025",
    "End of Support Date": "1/31/2030"
@@ -2235,6 +2550,7 @@
    "Model": "ThinkPad X13 Gen 4 AMD",
    "Machine Types": "21J3, 21J4",
    "Announce Date": "10/23/2024",
+   "Platform": "",
    "Last Order Date": "12/31/2025",
    "End of Production Date": "1/31/2026",
    "End of Support Date": "1/31/2031"
@@ -2243,6 +2559,7 @@
    "Model": "ThinkPad X13 Gen 5",
    "Machine Types": "21LU, 21LV",
    "Announce Date": "5/28/2024",
+   "Platform": "",
    "Last Order Date": "12/31/2025",
    "End of Production Date": "1/31/2026",
    "End of Support Date": "1/31/2031"
@@ -2251,6 +2568,7 @@
    "Model": "ThinkPad X13 Gen 6",
    "Machine Types": "21KR, 21RL",
    "Announce Date": "6/17/2025",
+   "Platform": "Intel-ARL",
    "Last Order Date": "12/31/2026",
    "End of Production Date": "1/31/2027",
    "End of Support Date": "1/31/2032"
@@ -2259,6 +2577,7 @@
    "Model": "ThinkPad X13 Gen 6 AMD",
    "Machine Types": "21RM, 21RN",
    "Announce Date": "7/10/2025",
+   "Platform": "AMD-Krackan",
    "Last Order Date": "12/31/2026",
    "End of Production Date": "1/31/2027",
    "End of Support Date": "1/31/2032"
@@ -2267,6 +2586,7 @@
    "Model": "ThinkPad X13 Gen 7",
    "Machine Types": "21YH, 21YJ",
    "Announce Date": "5/20/2026",
+   "Platform": "Intel-PTL-H484",
    "Last Order Date": "12/31/2027",
    "End of Production Date": "1/31/2028",
    "End of Support Date": "1/31/2033"
@@ -2275,6 +2595,7 @@
    "Model": "ThinkPad X13 Yoga Gen 1",
    "Machine Types": "20SX, 20SY",
    "Announce Date": "5/19/2020",
+   "Platform": "",
    "Last Order Date": "12/31/2021",
    "End of Production Date": "1/31/2022",
    "End of Support Date": "1/31/2027"
@@ -2283,6 +2604,7 @@
    "Model": "ThinkPad X13 Yoga Gen 2",
    "Machine Types": "20W8, 20W9",
    "Announce Date": "4/27/2021",
+   "Platform": "",
    "Last Order Date": "9/30/2023",
    "End of Production Date": "10/30/2023",
    "End of Support Date": "10/30/2028"
@@ -2291,6 +2613,7 @@
    "Model": "ThinkPad X13 Yoga Gen 3",
    "Machine Types": "21AW, 21AX",
    "Announce Date": "5/30/2022",
+   "Platform": "",
    "Last Order Date": "12/31/2024",
    "End of Production Date": "1/31/2025",
    "End of Support Date": "1/31/2030"
@@ -2299,14 +2622,16 @@
    "Model": "ThinkPad X13 Yoga Gen 4",
    "Machine Types": "21F2, 21F3",
    "Announce Date": "5/9/2023",
+   "Platform": "",
    "Last Order Date": "12/31/2024",
    "End of Production Date": "1/31/2025",
    "End of Support Date": "1/31/2030"
  },
  {
-   "Model": "ThinkPad X13s Gen 1 ",
+   "Model": "ThinkPad X13s Gen 1",
    "Machine Types": "21BX, 21BY",
    "Announce Date": "4/2/2024",
+   "Platform": "",
    "Last Order Date": "7/1/2025",
    "End of Production Date": "8/1/2025",
    "End of Support Date": "8/1/2030"
@@ -2315,6 +2640,7 @@
    "Model": "ThinkPad X270",
    "Machine Types": "20HM, 20HN, 20K5, 20K6",
    "Announce Date": "2/7/2017",
+   "Platform": "",
    "Last Order Date": "2/29/2020",
    "End of Production Date": "3/29/2020",
    "End of Support Date": "3/29/2025"
@@ -2323,6 +2649,7 @@
    "Model": "ThinkPad X280",
    "Machine Types": "20KE, 20KF",
    "Announce Date": "2/6/2018",
+   "Platform": "",
    "Last Order Date": "6/30/2020",
    "End of Production Date": "7/30/2020",
    "End of Support Date": "7/30/2025"
@@ -2331,6 +2658,7 @@
    "Model": "ThinkPad X380 Yoga",
    "Machine Types": "20LH, 20LJ",
    "Announce Date": "2/6/2018",
+   "Platform": "",
    "Last Order Date": "6/30/2020",
    "End of Production Date": "7/30/2020",
    "End of Support Date": "7/30/2025"
@@ -2339,6 +2667,7 @@
    "Model": "ThinkPad X390",
    "Machine Types": "20Q0, 20Q1, 20SC, 20SD",
    "Announce Date": "3/19/2019",
+   "Platform": "",
    "Last Order Date": "12/31/2020",
    "End of Production Date": "1/31/2021",
    "End of Support Date": "1/31/2026"
@@ -2347,6 +2676,7 @@
    "Model": "ThinkPad X390 Yoga",
    "Machine Types": "20NN, 20NQ",
    "Announce Date": "4/30/2019",
+   "Platform": "",
    "Last Order Date": "12/31/2020",
    "End of Production Date": "1/31/2021",
    "End of Support Date": "1/31/2026"
@@ -2355,6 +2685,7 @@
    "Model": "ThinkPad X395",
    "Machine Types": "20NL, 20NM",
    "Announce Date": "6/4/2019",
+   "Platform": "",
    "Last Order Date": "12/31/2020",
    "End of Production Date": "1/31/2021",
    "End of Support Date": "1/31/2026"
@@ -2363,6 +2694,7 @@
    "Model": "ThinkPad X9-14 Gen 1",
    "Machine Types": "21QA, 21QB",
    "Announce Date": "1/17/2025",
+   "Platform": "",
    "Last Order Date": "7/31/2027",
    "End of Production Date": "8/31/2027",
    "End of Support Date": "8/31/2032"
@@ -2371,14 +2703,16 @@
    "Model": "ThinkPad X9-15 Gen 1",
    "Machine Types": "21Q6, 21Q7",
    "Announce Date": "1/15/2025",
-   "Last Order Date": "7/31/2027",
-   "End of Production Date": "8/31/2027",
-   "End of Support Date": "8/31/2032"
+   "Platform": "Intel-PTL-H484",
+   "Last Order Date": "3/31/2028",
+   "End of Production Date": "4/30/2028",
+   "End of Support Date": "4/30/2033"
  },
  {
    "Model": "ThinkPad Z13 Gen 1",
    "Machine Types": "21D2, 21D3",
    "Announce Date": "5/24/2022",
+   "Platform": "",
    "Last Order Date": "3/31/2024",
    "End of Production Date": "4/30/2024",
    "End of Support Date": "4/30/2029"
@@ -2387,6 +2721,7 @@
    "Model": "ThinkPad Z13 Gen 2",
    "Machine Types": "21JV, 21JW",
    "Announce Date": "11/21/2023",
+   "Platform": "",
    "Last Order Date": "12/31/2024",
    "End of Production Date": "1/31/2025",
    "End of Support Date": "1/31/2030"
@@ -2395,6 +2730,7 @@
    "Model": "ThinkPad Z16 Gen 1",
    "Machine Types": "21D4, 21D5",
    "Announce Date": "6/6/2022",
+   "Platform": "",
    "Last Order Date": "3/31/2024",
    "End of Production Date": "4/30/2024",
    "End of Support Date": "4/30/2029"
@@ -2403,22 +2739,16 @@
    "Model": "ThinkPad Z16 Gen 2",
    "Machine Types": "21JX, 21JY",
    "Announce Date": "11/2/2023",
+   "Platform": "",
    "Last Order Date": "9/30/2025",
    "End of Production Date": "10/30/2025",
    "End of Support Date": "10/30/2030"
  },
  {
-   "Model": "ThinkStation  PGX",
-   "Machine Types": "30KL, 30KM",
-   "Announce Date": "3/1/2026",
-   "Last Order Date": "9/30/2027",
-   "End of Production Date": "10/30/2027",
-   "End of Support Date": "10/30/2032"
- },
- {
    "Model": "ThinkStation P2 Tower Gen 2",
    "Machine Types": "30FR, 30FS",
    "Announce Date": "2/4/2025",
+   "Platform": "Intel-Arrow Lake",
    "Last Order Date": "12/31/2027",
    "End of Production Date": "1/31/2028",
    "End of Support Date": "1/31/2033"
@@ -2427,14 +2757,16 @@
    "Model": "ThinkStation P3 Tiny Gen 2",
    "Machine Types": "30H0, 30H1",
    "Announce Date": "8/27/2024",
+   "Platform": "Intel-Arrow Lake",
    "Last Order Date": "12/31/2027",
    "End of Production Date": "1/31/2028",
    "End of Support Date": "1/31/2033"
  },
  {
-   "Model": "ThinkStation P3 Tower Gen 2 ",
+   "Model": "ThinkStation P3 Tower Gen 2",
    "Machine Types": "30GS, 30GU",
    "Announce Date": "10/8/2024",
+   "Platform": "",
    "Last Order Date": "12/31/2027",
    "End of Production Date": "1/31/2028",
    "End of Support Date": "1/31/2033"
@@ -2443,14 +2775,52 @@
    "Model": "ThinkStation P3 Ultra Gen 2",
    "Machine Types": "30HA, 30HB",
    "Announce Date": "10/29/2024",
+   "Platform": "Intel-Arrow Lake",
    "Last Order Date": "12/31/2027",
    "End of Production Date": "1/31/2028",
    "End of Support Date": "1/31/2033"
  },
  {
+   "Model": "ThinkStation P320 SFF",
+   "Machine Types": "30BK",
+   "Announce Date": "4/17/2026",
+   "Platform": "",
+   "Last Order Date": "6/30/2021",
+   "End of Production Date": "7/30/2021",
+   "End of Support Date": "7/30/2026"
+ },
+ {
+   "Model": "ThinkStation P320 Tower",
+   "Machine Types": "30BH",
+   "Announce Date": "4/17/2026",
+   "Platform": "",
+   "Last Order Date": "6/30/2021",
+   "End of Production Date": "7/30/2021",
+   "End of Support Date": "7/30/2026"
+ },
+ {
+   "Model": "ThinkStation P330 SFF",
+   "Machine Types": "30C7",
+   "Announce Date": "7/27/2018",
+   "Platform": "",
+   "Last Order Date": "9/16/2019",
+   "End of Production Date": "10/16/2019",
+   "End of Support Date": "10/16/2024"
+ },
+ {
    "Model": "ThinkStation P330 SFF Gen 2",
    "Machine Types": "30AJ, 30AK",
    "Announce Date": "5/1/2014",
+   "Platform": "",
+   "Last Order Date": "3/31/2021",
+   "End of Production Date": "4/30/2021",
+   "End of Support Date": "4/30/2026"
+ },
+ {
+   "Model": "ThinkStation P330 Tiny",
+   "Machine Types": "30CE, 30CF",
+   "Announce Date": "1/16/2020",
+   "Platform": "",
    "Last Order Date": "3/31/2021",
    "End of Production Date": "4/30/2021",
    "End of Support Date": "4/30/2026"
@@ -2459,6 +2829,7 @@
    "Model": "ThinkStation P330 Tower",
    "Machine Types": "30CS",
    "Announce Date": "10/2/2018",
+   "Platform": "",
    "Last Order Date": "3/15/2023",
    "End of Production Date": "4/15/2023",
    "End of Support Date": "4/15/2028"
@@ -2467,6 +2838,7 @@
    "Model": "ThinkStation P330 Tower Gen 2",
    "Machine Types": "30AG, 30AH",
    "Announce Date": "5/1/2014",
+   "Platform": "",
    "Last Order Date": "3/31/2021",
    "End of Production Date": "4/30/2021",
    "End of Support Date": "4/30/2026"
@@ -2475,6 +2847,7 @@
    "Model": "ThinkStation P340 SFF",
    "Machine Types": "30DK, 30DL",
    "Announce Date": "10/11/2022",
+   "Platform": "",
    "Last Order Date": "3/15/2023",
    "End of Production Date": "4/15/2023",
    "End of Support Date": "4/15/2028"
@@ -2483,6 +2856,7 @@
    "Model": "ThinkStation P340 Tiny",
    "Machine Types": "30DE, 30DF, 30DR",
    "Announce Date": "3/29/2022",
+   "Platform": "",
    "Last Order Date": "3/15/2023",
    "End of Production Date": "4/15/2023",
    "End of Support Date": "4/15/2028"
@@ -2491,6 +2865,7 @@
    "Model": "ThinkStation P348 Tower",
    "Machine Types": "30EQ, 30ER",
    "Announce Date": "3/29/2022",
+   "Platform": "",
    "Last Order Date": "4/30/2023",
    "End of Production Date": "5/30/2023",
    "End of Support Date": "5/30/2028"
@@ -2499,6 +2874,7 @@
    "Model": "ThinkStation P350 SFF",
    "Machine Types": "30E6, 30EF",
    "Announce Date": "6/17/2022",
+   "Platform": "",
    "Last Order Date": "3/15/2023",
    "End of Production Date": "4/15/2023",
    "End of Support Date": "4/15/2028"
@@ -2507,6 +2883,7 @@
    "Model": "ThinkStation P350 Tiny",
    "Machine Types": "30EG, 30EJ",
    "Announce Date": "3/29/2022",
+   "Platform": "",
    "Last Order Date": "3/15/2023",
    "End of Production Date": "4/15/2023",
    "End of Support Date": "4/15/2028"
@@ -2515,6 +2892,7 @@
    "Model": "ThinkStation P350 Tower",
    "Machine Types": "30E3, 30E4",
    "Announce Date": "6/17/2022",
+   "Platform": "",
    "Last Order Date": "3/15/2023",
    "End of Production Date": "4/15/2023",
    "End of Support Date": "4/15/2028"
@@ -2523,6 +2901,7 @@
    "Model": "ThinkStation P358 Tower",
    "Machine Types": "30GK, 30GL",
    "Announce Date": "12/13/2022",
+   "Platform": "",
    "Last Order Date": "6/30/2024",
    "End of Production Date": "7/30/2024",
    "End of Support Date": "7/30/2029"
@@ -2531,6 +2910,7 @@
    "Model": "ThinkStation P360 Tiny",
    "Machine Types": "30FB, 30FC, 30FD",
    "Announce Date": "3/18/2022",
+   "Platform": "",
    "Last Order Date": "6/30/2024",
    "End of Production Date": "7/30/2024",
    "End of Support Date": "7/30/2029"
@@ -2539,6 +2919,7 @@
    "Model": "ThinkStation P360 Tower",
    "Machine Types": "30FM, 30FN",
    "Announce Date": "4/28/2022",
+   "Platform": "",
    "Last Order Date": "6/30/2024",
    "End of Production Date": "7/30/2024",
    "End of Support Date": "7/30/2029"
@@ -2547,14 +2928,25 @@
    "Model": "ThinkStation P360 Ultra",
    "Machine Types": "30G1, 30G2",
    "Announce Date": "10/11/2022",
+   "Platform": "",
    "Last Order Date": "6/30/2024",
    "End of Production Date": "7/30/2024",
    "End of Support Date": "7/30/2029"
  },
  {
+   "Model": "ThinkStation P4",
+   "Machine Types": "30KR, 30KN, 30KQ",
+   "Announce Date": "10/27/2026",
+   "Platform": "AMD-Ryzen Pro",
+   "Last Order Date": "9/30/2028",
+   "End of Production Date": "10/30/2028",
+   "End of Support Date": "10/30/2033"
+ },
+ {
    "Model": "ThinkStation P5 Tower Gen 2",
    "Machine Types": "30G9, 30GA",
    "Announce Date": "2/12/2026",
+   "Platform": "Intel-Granite Rapids",
    "Last Order Date": "3/31/2029",
    "End of Production Date": "4/30/2029",
    "End of Support Date": "4/30/2034"
@@ -2563,6 +2955,7 @@
    "Model": "ThinkStation P520 Tower",
    "Machine Types": "30BE, 30BF",
    "Announce Date": "1/25/2018",
+   "Platform": "",
    "Last Order Date": "3/31/2024",
    "End of Production Date": "4/30/2024",
    "End of Support Date": "4/30/2029"
@@ -2571,6 +2964,7 @@
    "Model": "ThinkStation P520C",
    "Machine Types": "30BX, 30BY",
    "Announce Date": "1/25/2018",
+   "Platform": "",
    "Last Order Date": "3/31/2024",
    "End of Production Date": "4/30/2024",
    "End of Support Date": "4/30/2029"
@@ -2579,22 +2973,25 @@
    "Model": "ThinkStation P620",
    "Machine Types": "30E0, 30E1",
    "Announce Date": "6/21/2022",
-   "Last Order Date": "3/31/2026",
-   "End of Production Date": "4/30/2026",
-   "End of Support Date": "4/30/2031"
+   "Platform": "",
+   "Last Order Date": "2/28/2026",
+   "End of Production Date": "3/28/2026",
+   "End of Support Date": "3/28/2031"
  },
  {
    "Model": "ThinkStation P7 Tower",
    "Machine Types": "30F2, 30F3",
    "Announce Date": "2/12/2026",
-   "Last Order Date": "3/31/2029",
-   "End of Production Date": "4/30/2029",
-   "End of Support Date": "4/30/2034"
+   "Platform": "Intel-Sapphire Rapids",
+   "Last Order Date": "10/31/2030",
+   "End of Production Date": "11/30/2030",
+   "End of Support Date": "11/30/2035"
  },
  {
    "Model": "ThinkStation P720 Tower",
    "Machine Types": "30BA, 30BB",
    "Announce Date": "9/26/2017",
+   "Platform": "",
    "Last Order Date": "3/31/2024",
    "End of Production Date": "4/30/2024",
    "End of Support Date": "4/30/2029"
@@ -2603,6 +3000,7 @@
    "Model": "ThinkStation P8",
    "Machine Types": "30HF, 30HH, 30HJ",
    "Announce Date": "1/8/2024",
+   "Platform": "",
    "Last Order Date": "3/30/2027",
    "End of Production Date": "4/30/2027",
    "End of Support Date": "4/30/2032"
@@ -2611,14 +3009,25 @@
    "Model": "ThinkStation P920 Tower",
    "Machine Types": "30BC, 30BD",
    "Announce Date": "2/9/2018",
+   "Platform": "",
    "Last Order Date": "3/31/2024",
    "End of Production Date": "4/30/2024",
    "End of Support Date": "4/30/2029"
  },
  {
+   "Model": "ThinkStation PGX",
+   "Machine Types": "30KL, 30KM",
+   "Announce Date": "3/1/2026",
+   "Platform": "",
+   "Last Order Date": "12/31/2027",
+   "End of Production Date": "1/31/2028",
+   "End of Support Date": "1/31/2033"
+ },
+ {
    "Model": "ThinkStation PX",
    "Machine Types": "30EU, 30EV",
    "Announce Date": "11/26/2024",
+   "Platform": "",
    "Last Order Date": "9/30/2026",
    "End of Production Date": "10/30/2026",
    "End of Support Date": "10/30/2031"
