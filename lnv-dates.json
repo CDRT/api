@@ -1269,15 +1269,6 @@
    "End of Support Date": "4/30/2033"
  },
  {
-   "Model": "ThinkPad P14s Gen 8 AMD",
-   "Machine Types": "",
-   "Announce Date": "",
-   "Platform": "AMD-Medusa-FP10",
-   "Last Order Date": "12/31/2028",
-   "End of Production Date": "1/31/2029",
-   "End of Support Date": "1/31/2034"
- },
- {
    "Model": "ThinkPad P15 Gen 1",
    "Machine Types": "20ST, 20SU",
    "Announce Date": "7/21/2020",
@@ -1774,7 +1765,7 @@
  },
  {
    "Model": "ThinkPad T14s Gen 2",
-   "Machine Types": "20WN, 20WN",
+   "Machine Types": "20WN, 20WM",
    "Announce Date": "3/22/2021",
    "Platform": "",
    "Last Order Date": "9/30/2023",
