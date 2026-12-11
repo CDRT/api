@@ -89,15 +89,6 @@
       "dataElements": []
     },
     {
-      "id": "TurnOffSmartMeetingAssistant",
-      "name": "Turn off Smart Meeting Assistant",
-      "category": "Device",
-      "subCategory": "Device Settings",
-      "description": "When this policy is enabled, the entire Smart Meeting Assistant feature suite of Commercial Vantage will be turned off. (Added in v20.2606.24.0)",
-      "omaUri": "./Device/Vendor/MSFT/Policy/Config/CommercialVantage~Policy~03E445D7B5956335BEDEF9340AC7E092~7D8BB8A33C8A8577FC2188C5539DFDBB~7951944913DEC79205443E57168B1CBD/42DD39335E141165EBD3DBE45593044B",
-      "dataElements": []
-    },
-    {
       "id": "TurnOffCamera",
       "name": "Turn off Camera",
       "category": "Device",
